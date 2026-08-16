@@ -107,12 +107,16 @@
 @layer base {
   * {
     @apply border-border outline-ring/50;
+    box-sizing: border-box;
   }
   body {
     @apply bg-background text-foreground;
+    overflow-x: hidden;
+    width: 100%;
   }
   html {
     @apply scroll-smooth;
+    overflow-x: hidden;
     font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   }
 }
@@ -246,4 +250,139 @@
 }
 .blob-cyan {
   background: linear-gradient(135deg, #22D3EE, #67E8F9);
+}
+
+/* ─── Mesh Gradient Background ─── */
+.mesh-gradient {
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(11, 95, 255, 0.06) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(34, 211, 238, 0.06) 0%, transparent 50%),
+    radial-gradient(ellipse at 60% 80%, rgba(11, 95, 255, 0.04) 0%, transparent 50%);
+}
+
+/* ─── 3D Tilt Hover ─── */
+.card-tilt {
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+  transform-style: preserve-3d;
+}
+.card-tilt:hover {
+  transform: perspective(800px) rotateY(-2deg) rotateX(2deg) translateY(-4px);
+  box-shadow: 0 20px 40px -12px rgba(11, 95, 255, 0.12);
+}
+
+/* ─── Left Accent Bar ─── */
+.accent-bar-left {
+  position: relative;
+}
+.accent-bar-left::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 12px;
+  bottom: 12px;
+  width: 3px;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #0B5FFF 0%, #22D3EE 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.accent-bar-left:hover::before {
+  opacity: 1;
+}
+
+/* ─── Zigzag Timeline ─── */
+.timeline-line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, #0B5FFF 0%, #22D3EE 50%, #0B5FFF 100%);
+  opacity: 0.2;
+  transform: translateX(-50%);
+}
+
+/* ─── Marquee Certifications ─── */
+@keyframes marquee-reverse {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+.animate-marquee-reverse {
+  animation: marquee-reverse 30s linear infinite;
+}
+
+/* ─── Stat Divider ─── */
+.stat-divider {
+  width: 1px;
+  background: linear-gradient(180deg, transparent 0%, rgba(34, 211, 238, 0.3) 50%, transparent 100%);
+}
+
+/* ─── Gradient Ring ─── */
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.gradient-ring {
+  position: relative;
+}
+.gradient-ring::before {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, #0B5FFF, #22D3EE, #67E8F9, #0B5FFF);
+  animation: spin-slow 6s linear infinite;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.gradient-ring:hover::before {
+  opacity: 1;
+}
+.gradient-ring > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* ─── Top Gradient Bar ─── */
+.gradient-top-bar {
+  position: relative;
+  overflow: hidden;
+}
+.gradient-top-bar::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #0B5FFF 0%, #22D3EE 100%);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.gradient-top-bar:hover::before {
+  transform: scaleX(1);
+}
+
+/* ─── Watermark Icon ─── */
+.watermark-icon {
+  position: relative;
+  overflow: hidden;
+}
+.watermark-icon::after {
+  content: "";
+  position: absolute;
+  right: -10px;
+  bottom: -10px;
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, rgba(11, 95, 255, 0.04), rgba(34, 211, 238, 0.04));
+  border-radius: 50%;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+  transform: scale(0.8);
+  opacity: 0;
+}
+.watermark-icon:hover::after {
+  transform: scale(1.2);
+  opacity: 1;
 }

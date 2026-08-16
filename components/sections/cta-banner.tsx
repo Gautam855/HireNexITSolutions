@@ -2,67 +2,72 @@
 
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import { ArrowRight, Briefcase } from "lucide-react";
+import { ArrowRight, Briefcase, Sparkles, PhoneCall } from "lucide-react";
 import { GradientButton } from "@/components/gradient-button";
-import { PixelParticles } from "@/components/pixel-particles";
+import Image from "next/image";
 
 export function CTABannerSection() {
   const { ref, inView } = useInView({ triggerOnce: true, threshold: 0.2 });
 
   return (
-    <section className="py-20 sm:py-24" id="cta">
+    <section className="py-16 sm:py-24 bg-white" id="cta">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
           ref={ref}
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 20 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
-          className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 px-8 sm:px-12 lg:px-20 py-16 sm:py-20 text-center"
+          transition={{ duration: 0.5 }}
+          className="relative rounded-3xl overflow-hidden bg-gradient-to-r from-blue-700 via-blue-600 to-cyan-600 p-8 sm:p-12 lg:p-16 text-white shadow-2xl"
         >
-          {/* Background decorations */}
-          <div className="absolute top-0 right-0 w-[300px] h-[300px] blob blob-blue" />
-          <div className="absolute bottom-0 left-0 w-[250px] h-[250px] blob blob-cyan" />
-          <div className="absolute inset-0 dot-grid-dark" />
-          <PixelParticles count={10} />
+          <div className="relative z-10 grid lg:grid-cols-12 gap-8 items-center">
+            {/* Left Content */}
+            <div className="lg:col-span-8 space-y-4 text-center lg:text-left">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/20 backdrop-blur-md text-xs font-semibold text-white">
+                <Sparkles className="w-3.5 h-3.5" />
+                100% Free Registration • No Upfront Fee
+              </div>
 
-          <svg
-            className="absolute top-1/2 left-0 w-full h-32 -translate-y-1/2 opacity-[0.06] pointer-events-none"
-            viewBox="0 0 1440 100"
-            aria-hidden="true"
-          >
-            <path
-              d="M0,50 C360,10 720,90 1080,40 S1440,60 1440,50"
-              stroke="url(#cta-ribbon)"
-              strokeWidth="2"
-              fill="none"
-            />
-            <defs>
-              <linearGradient id="cta-ribbon" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stopColor="#0B5FFF" />
-                <stop offset="100%" stopColor="#22D3EE" />
-              </linearGradient>
-            </defs>
-          </svg>
+              <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight">
+                Ready to Get Your First <br />
+                High-Paying IT Job?
+              </h2>
 
-          <div className="relative z-10">
-            <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4">
-              Ready to Launch
-              <br />
-              <span className="text-shimmer">Your IT Career?</span>
-            </h2>
-            <p className="text-base sm:text-lg text-gray-300 max-w-lg mx-auto mb-8">
-              Join our talent pool for free and get connected to top companies.
-              Training, preparation, and placement — all in one place.
-            </p>
-            <div className="flex flex-col sm:flex-row justify-center gap-4">
-              <GradientButton href="/contact" size="lg">
-                <Briefcase className="w-4 h-4" />
-                Join Talent Pool — Free
-              </GradientButton>
-              <GradientButton href="/contact" variant="outline" size="lg" className="!text-white !border-white/20 hover:!border-white/40 hover:!bg-white/5">
-                Book Consultation
-                <ArrowRight className="w-4 h-4" />
-              </GradientButton>
+              <p className="text-sm sm:text-base text-blue-100 max-w-xl leading-relaxed">
+                Join 500+ happy students who learned skills with our friendly mentors and got placed in top companies. Talk to our career counselor today!
+              </p>
+
+              <div className="flex flex-col sm:flex-row justify-center lg:justify-start items-center gap-3 pt-2">
+                <GradientButton
+                  href="/contact"
+                  size="lg"
+                  className="!bg-white !text-blue-900 hover:!bg-gray-100 !shadow-lg"
+                >
+                  <Briefcase className="w-4 h-4 text-blue-700" />
+                  Join for Free Today
+                </GradientButton>
+
+                <GradientButton
+                  href="/contact"
+                  variant="outline"
+                  size="lg"
+                  className="!text-white !border-white/40 hover:!bg-white/10"
+                >
+                  <PhoneCall className="w-4 h-4" />
+                  Talk to Career Mentor
+                </GradientButton>
+              </div>
+            </div>
+
+            {/* Right Image */}
+            <div className="lg:col-span-4 hidden lg:flex justify-center">
+              <div className="relative w-64 h-64 rounded-3xl overflow-hidden border-4 border-white/30 shadow-2xl">
+                <Image
+                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&auto=format&fit=crop&q=80"
+                  alt="Friendly mentor"
+                  fill
+                  className="object-cover"
+                />
+              </div>
             </div>
           </div>
         </motion.div>

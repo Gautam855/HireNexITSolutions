@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import { Upload, BookOpen, Target, Trophy } from "lucide-react";
+import { Upload, BookOpen, Target, Trophy, ArrowRight } from "lucide-react";
 import { SectionHeading } from "@/components/section-heading";
 import { PROCESS_STEPS } from "@/lib/constants";
 
@@ -17,46 +17,47 @@ export function ProcessSection() {
   const { ref, inView } = useInView({ triggerOnce: true, threshold: 0.1 });
 
   return (
-    <section className="py-20 sm:py-28 bg-gray-50" id="process">
+    <section className="py-20 sm:py-28 bg-white" id="process">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          label="How It Works"
-          title="Your Journey to a Great Career"
-          subtitle="A simple 4-step process to go from where you are to where you want to be."
+          label="Simple Process"
+          title="4 Easy Steps to Get Your IT Job"
+          subtitle="A simple, friendly path from learning skills to receiving your company offer letter."
         />
 
-        <div ref={ref} className="relative">
-          {/* Connecting gradient line — desktop only */}
-          <div className="hidden lg:block absolute top-[3.25rem] left-[12%] right-[12%] h-0.5 bg-gradient-to-r from-blue-700 via-blue-500 to-cyan-400 opacity-20" />
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-6">
-            {PROCESS_STEPS.map((step, i) => (
-              <motion.div
-                key={step.step}
-                initial={{ opacity: 0, y: 30 }}
-                animate={inView ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.5, delay: i * 0.15 }}
-                className="relative flex flex-col items-center text-center"
-              >
-                {/* Step number circle */}
-                <div className="relative z-10 flex items-center justify-center w-[4.25rem] h-[4.25rem] rounded-full bg-brand-gradient text-white shadow-lg shadow-blue-700/20 mb-5">
-                  <div className="flex items-center justify-center w-[3.5rem] h-[3.5rem] rounded-full bg-white/10">
+        <div ref={ref} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {PROCESS_STEPS.map((step, i) => (
+            <motion.div
+              key={step.step}
+              initial={{ opacity: 0, y: 20 }}
+              animate={inView ? { opacity: 1, y: 0 } : {}}
+              transition={{ duration: 0.4, delay: i * 0.1 }}
+              className="p-6 rounded-2xl bg-gray-50 border border-gray-200/80 hover:bg-white hover:border-blue-500/30 hover:shadow-xl transition-all duration-300 flex flex-col justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between gap-4 mb-6">
+                  <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center font-bold">
                     {iconMap[step.icon]}
                   </div>
-                  <span className="absolute -top-1 -right-1 flex items-center justify-center w-6 h-6 rounded-full bg-white text-blue-700 text-xs font-bold shadow-sm border border-gray-200/60">
-                    {step.step}
+                  <span className="text-3xl font-heading font-black text-blue-200">
+                    0{step.step}
                   </span>
                 </div>
 
-                <h3 className="text-lg font-heading font-semibold text-navy-900 mb-2">
+                <h3 className="text-base font-heading font-bold text-navy-900 mb-2">
                   {step.title}
                 </h3>
-                <p className="text-sm text-gray-600 leading-relaxed max-w-[240px]">
+                <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
                   {step.description}
                 </p>
-              </motion.div>
-            ))}
-          </div>
+              </div>
+
+              <div className="mt-6 pt-4 border-t border-gray-200/60 text-xs font-semibold text-blue-700 flex items-center gap-1">
+                <span>Step 0{step.step}</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </div>
+            </motion.div>
+          ))}
         </div>
       </div>
     </section>

@@ -1,228 +1,316 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { ArrowRight, CalendarCheck, Briefcase, Phone, Mail } from "lucide-react";
+import { useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import {
+  ArrowRight,
+  Sparkles,
+  CheckCircle2,
+  Star,
+  Users,
+  ShieldCheck,
+  TrendingUp,
+  Award,
+  PhoneCall,
+  MessageCircle,
+  Clock,
+  Briefcase,
+  Layers,
+  ChevronRight,
+  Zap,
+} from "lucide-react";
 import { GradientButton } from "@/components/gradient-button";
 import { PixelParticles } from "@/components/pixel-particles";
 import { BRAND } from "@/lib/constants";
 import Image from "next/image";
+import Link from "next/link";
 
-const trustBadges = [
-  { value: "500+", label: "Successful Placements" },
-  { value: "95%", label: "Placement Rate" },
-  { value: "200+", label: "Partner Companies" },
+const FEATURED_TRACKS = [
+  {
+    id: "data-analyst",
+    title: "Data Analyst & Business Intelligence",
+    slug: "data-analyst",
+    salary: "6.5 – 10 LPA",
+    duration: "8 Weeks",
+    tag: "Most In-Demand",
+    tools: ["SQL", "Power BI", "Excel", "Python Basics"],
+    hiring: ["Cognizant", "Deloitte", "Infosys"],
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&auto=format&fit=crop&q=80",
+    desc: "Transform business data into actionable dashboards. Zero coding required to start.",
+  },
+  {
+    id: "software-developer",
+    title: "Full Stack Software Developer",
+    slug: "software-developer",
+    salary: "7.0 – 14 LPA",
+    duration: "12 Weeks",
+    tag: "High Salary",
+    tools: ["React JS", "Node JS", "SQL", "Git & Cloud"],
+    hiring: ["TCS", "HCL Tech", "Tech Mahindra"],
+    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&auto=format&fit=crop&q=80",
+    desc: "Build modern web applications from frontend interfaces to scalable backend APIs.",
+  },
+  {
+    id: "business-analyst",
+    title: "Agile Business Analyst (BA)",
+    slug: "business-analyst",
+    salary: "8.0 – 12 LPA",
+    duration: "10 Weeks",
+    tag: "No Coding",
+    tools: ["Agile & Scrum", "JIRA", "BRD Writing", "Wireframing"],
+    hiring: ["Deloitte", "Capgemini", "Accenture"],
+    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=900&auto=format&fit=crop&q=80",
+    desc: "Act as the communication bridge between client business needs and engineering teams.",
+  },
+  {
+    id: "data-scientist",
+    title: "AI & Data Science Specialist",
+    slug: "data-scientist",
+    salary: "9.0 – 16 LPA",
+    duration: "12 Weeks",
+    tag: "Trending Tech",
+    tools: ["Python AI", "Machine Learning", "Pandas", "Scikit-Learn"],
+    hiring: ["LTIMindtree", "Cognizant", "Startups"],
+    image: "https://images.unsplash.com/photo-1507668077129-56e32842fceb?w=900&auto=format&fit=crop&q=80",
+    desc: "Build intelligent machine learning models that predict business trends and automate decisions.",
+  },
 ];
 
 export function HeroSection() {
+  const [activeTrackIndex, setActiveTrackIndex] = useState(0);
+  const activeTrack = FEATURED_TRACKS[activeTrackIndex];
+
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden bg-navy-950 pt-20">
-      {/* Background: Dot grid */}
-      <div className="absolute inset-0 dot-grid-dark" />
+    <section className="relative min-h-screen flex flex-col justify-between overflow-hidden bg-navy-950 pt-28 pb-16 sm:pt-36 sm:pb-24">
+      {/* ─── Ambient Glow Background ─── */}
+      <div className="absolute inset-0 dot-grid-dark opacity-50 pointer-events-none" />
+      <div className="absolute top-12 left-1/2 -translate-x-1/2 w-[850px] h-[450px] bg-gradient-to-b from-blue-600/20 via-cyan-400/10 to-transparent blur-[140px] pointer-events-none -z-10" />
+      <div className="absolute top-1/3 -left-32 w-96 h-96 bg-blue-700/20 blur-[120px] rounded-full pointer-events-none -z-10" />
+      <div className="absolute bottom-10 -right-32 w-96 h-96 bg-cyan-500/15 blur-[120px] rounded-full pointer-events-none -z-10" />
+      <PixelParticles count={12} />
 
-      {/* Background: Gradient blobs */}
-      <div className="absolute top-20 right-0 w-[500px] h-[500px] blob blob-blue" />
-      <div className="absolute bottom-10 left-0 w-[400px] h-[400px] blob blob-cyan" />
+      <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 text-center flex-1 flex flex-col justify-center">
+        {/* ─── 1. Minimalist Header & Badge ─── */}
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass border border-white/15 text-xs font-semibold text-cyan-300 shadow-md mb-6 mx-auto"
+        >
+          <span className="flex h-2 w-2 relative">
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+            <span className="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
+          </span>
+          <span>Next-Gen IT Career Accelerator • 500+ Placed Alumni</span>
+        </motion.div>
 
-      {/* Pixel particles */}
-      <PixelParticles count={15} />
+        {/* ─── 2. Punchy Minimalist Typography ─── */}
+        <motion.h1
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.1 }}
+          className="font-heading text-3.5xl sm:text-5.5xl lg:text-6xl font-extrabold text-white leading-[1.12] tracking-tight max-w-4xl mx-auto mb-5"
+        >
+          Master High-Demand IT Skills. <br />
+          <span className="text-shimmer">Get Placed in Top Tech Companies.</span>
+        </motion.h1>
 
-      {/* Ribbon SVG */}
-      <svg
-        className="absolute top-1/2 left-0 w-full h-64 -translate-y-1/2 opacity-[0.06] pointer-events-none"
-        viewBox="0 0 1440 200"
-        aria-hidden="true"
-      >
-        <path
-          d="M0,100 C360,20 720,180 1080,80 S1440,120 1440,100"
-          stroke="url(#ribbon-grad)"
-          strokeWidth="3"
-          fill="none"
-        />
-        <defs>
-          <linearGradient id="ribbon-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#0B5FFF" />
-            <stop offset="100%" stopColor="#22D3EE" />
-          </linearGradient>
-        </defs>
-      </svg>
+        {/* ─── 3. Clean Subtitle ─── */}
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          className="text-sm sm:text-base lg:text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed mb-8"
+        >
+          Live 1-on-1 mentorship by working software leads, production capstone labs, and direct corporate recruitment pipelines across 200+ partner companies.
+        </motion.p>
 
-      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-0">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
-          {/* Left: Text Content */}
-          <div>
-            <motion.h1
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-              className="font-heading text-4xl sm:text-5xl lg:text-6xl xl:text-[4rem] font-bold leading-[1.1] tracking-tight text-white"
-            >
-              IT Staffing Agency.
-              <br />
-              <span className="text-shimmer">Hire Smarter.</span>
-              <br />
-              Get Hired Faster.
-            </motion.h1>
+        {/* ─── 4. Action Buttons Strip ─── */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.3 }}
+          className="flex flex-wrap items-center justify-center gap-3.5 mb-14"
+        >
+          <GradientButton href="/training" size="lg" className="shadow-xl">
+            Explore Career Tracks
+            <ArrowRight className="w-4 h-4" />
+          </GradientButton>
 
-            <motion.p
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              className="mt-6 text-base sm:text-lg text-gray-300 leading-relaxed max-w-lg"
-            >
-              Connecting verified talent with global companies across IT,
-              Engineering, and Business roles. From training to placement — we&apos;ve
-              got you covered.
-            </motion.p>
+          <GradientButton
+            href="/contact"
+            variant="outline"
+            size="lg"
+            className="!text-white !border-white/20 hover:!border-white/40 hover:!bg-white/10"
+          >
+            <PhoneCall className="w-4 h-4 text-cyan-400" />
+            Book Free 1-on-1 Call
+          </GradientButton>
 
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.3 }}
-              className="mt-8 flex flex-col sm:flex-row gap-4"
-            >
-              <GradientButton href="/contact" size="lg">
-                <CalendarCheck className="w-4 h-4" />
-                Book Consultation
-              </GradientButton>
-              <GradientButton href="/contact" variant="outline" size="lg" className="!text-white !border-white/20 hover:!border-white/40 hover:!bg-white/5">
-                <Briefcase className="w-4 h-4" />
-                Join Talent Pool — Free
-              </GradientButton>
-            </motion.div>
+          <a
+            href={`https://wa.me/${BRAND.whatsapp.replace(/[^0-9]/g, "")}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-5 py-3.5 rounded-full glass border border-emerald-500/30 text-emerald-300 hover:text-white hover:bg-emerald-600/30 text-xs sm:text-sm font-semibold transition-all shadow-sm"
+          >
+            <MessageCircle className="w-4 h-4 text-emerald-400" />
+            WhatsApp Us
+          </a>
+        </motion.div>
 
-            {/* Trust Badges */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.5 }}
-              className="mt-12 flex flex-wrap items-center gap-6 sm:gap-10"
-            >
-              {trustBadges.map((badge, i) => (
-                <div key={i} className="flex items-center gap-2">
-                  <span className="text-2xl sm:text-3xl font-heading font-bold text-brand-gradient">
-                    {badge.value}
-                  </span>
-                  <span className="text-xs sm:text-sm text-gray-400 leading-tight max-w-[80px]">
-                    {badge.label}
-                  </span>
-                </div>
-              ))}
-            </motion.div>
+        {/* ─── 5. Creative Minimalist Interactive Track Showcase ─── */}
+        <motion.div
+          initial={{ opacity: 0, y: 25 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 0.4 }}
+          className="max-w-4xl mx-auto w-full text-left"
+        >
+          {/* Track Selector Tabs */}
+          <div className="flex items-center justify-center gap-2 overflow-x-auto pb-3 scrollbar-none mb-4">
+            {FEATURED_TRACKS.map((t, idx) => (
+              <button
+                key={t.id}
+                onClick={() => setActiveTrackIndex(idx)}
+                className={`px-4 py-2 rounded-full text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
+                  activeTrackIndex === idx
+                    ? "bg-blue-700 text-white shadow-lg shadow-blue-700/30 scale-105 border border-cyan-400/40"
+                    : "glass border border-white/10 text-gray-300 hover:text-white hover:border-white/25"
+                }`}
+              >
+                {t.title.split("&")[0]}
+              </button>
+            ))}
           </div>
 
-          {/* Right: Contact Card */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9, x: 40 }}
-            animate={{ opacity: 1, scale: 1, x: 0 }}
-            transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
-            className="relative hidden lg:block"
-          >
-            <div className="relative">
-              {/* Glow behind */}
-              <div className="absolute inset-0 bg-brand-gradient rounded-3xl blur-3xl opacity-15 scale-105" />
+          {/* Interactive Card Frame */}
+          <div className="glass rounded-3xl p-5 sm:p-7 border border-white/15 shadow-2xl backdrop-blur-xl bg-navy-900/60 overflow-hidden relative group">
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={activeTrack.id}
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -8 }}
+                transition={{ duration: 0.25 }}
+                className="grid md:grid-cols-12 gap-6 items-center"
+              >
+                {/* Photo Thumbnail */}
+                <div className="md:col-span-5 relative h-48 sm:h-60 w-full rounded-2xl overflow-hidden bg-gray-900 border border-white/10 shadow-md">
+                  <Image
+                    src={activeTrack.image}
+                    alt={activeTrack.title}
+                    fill
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    sizes="(max-width: 768px) 100vw, 40vw"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent" />
 
-              {/* Main card */}
-              <div className="relative glass rounded-2xl p-8 space-y-6">
-                <div className="text-center">
-                  <div className="inline-flex items-center justify-center rounded-xl bg-white/95 shadow-sm backdrop-blur-sm px-4 py-2 mb-4">
-                    <Image
-                      src="/new_logo.png"
-                      alt="Hire Nex IT Solutions"
-                      width={180}
-                      height={120}
-                      className="h-14 w-auto object-contain"
-                    />
+                  <span className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-blue-600 text-white text-[10px] font-bold shadow-sm">
+                    {activeTrack.tag}
+                  </span>
+
+                  <div className="absolute bottom-3 left-3 right-3 text-white flex items-center justify-between">
+                    <span className="text-xs font-bold text-cyan-300 flex items-center gap-1">
+                      <Clock className="w-3.5 h-3.5" /> {activeTrack.duration} Live Online
+                    </span>
+                    <span className="text-xs font-black text-emerald-400">
+                      {activeTrack.salary}
+                    </span>
                   </div>
-                  <h3 className="font-heading text-xl font-semibold text-white">
-                    Start Your IT Career
-                  </h3>
-                  <p className="text-sm text-gray-400 mt-1">
-                    Get trained. Get placed. Get growing.
-                  </p>
                 </div>
 
-                {/* Quick stats */}
-                <div className="grid grid-cols-3 gap-3">
-                  {[
-                    { label: "Placements", value: "500+" },
-                    { label: "Placement Rate", value: "95%" },
-                    { label: "Companies", value: "200+" },
-                  ].map((stat, i) => (
-                    <motion.div
-                      key={i}
-                      initial={{ opacity: 0, y: 10 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      transition={{ delay: 0.6 + i * 0.1 }}
-                      className="text-center p-3 rounded-xl bg-white/5 border border-white/5"
+                {/* Track Details & Actions */}
+                <div className="md:col-span-7 space-y-3.5">
+                  <div>
+                    <h3 className="font-heading text-lg sm:text-xl font-bold text-white leading-snug">
+                      {activeTrack.title}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-gray-300 mt-1 leading-relaxed">
+                      {activeTrack.desc}
+                    </p>
+                  </div>
+
+                  {/* Tools Taught */}
+                  <div className="space-y-1">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-cyan-400">
+                      Skills & Tools Covered:
+                    </span>
+                    <div className="flex flex-wrap gap-1.5">
+                      {activeTrack.tools.map((tool) => (
+                        <span
+                          key={tool}
+                          className="px-2.5 py-0.5 rounded-md bg-white/10 border border-white/10 text-white text-[11px] font-mono"
+                        >
+                          {tool}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Hiring Companies & CTA */}
+                  <div className="pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                    <div className="text-[11px] text-gray-400">
+                      <span>Hiring: </span>
+                      <span className="text-gray-200 font-semibold">
+                        {activeTrack.hiring.join(", ")}
+                      </span>
+                    </div>
+
+                    <Link
+                      href={`/training/${activeTrack.slug}`}
+                      className="inline-flex items-center gap-1 text-xs font-bold text-cyan-400 hover:text-cyan-300 transition-colors"
                     >
-                      <p className="text-lg font-bold text-white">{stat.value}</p>
-                      <p className="text-[10px] text-gray-400 uppercase tracking-wider mt-0.5">
-                        {stat.label}
-                      </p>
-                    </motion.div>
-                  ))}
+                      View Full Curriculum & Syllabus &rarr;
+                    </Link>
+                  </div>
                 </div>
-
-                {/* Contact info */}
-                <div className="space-y-3 pt-2">
-                  <a
-                    href={`tel:${BRAND.phone}`}
-                    className="flex items-center gap-3 p-3 rounded-xl bg-white/5 border border-white/5 hover:bg-white/10 transition-colors group"
-                  >
-                    <div className="flex items-center justify-center w-10 h-10 rounded-lg bg-brand-gradient text-white shrink-0">
-                      <Phone className="w-4 h-4" />
-                    </div>
-                    <div>
-                      <p className="text-[10px] text-gray-500 uppercase tracking-wider">Call Us</p>
-                      <p className="text-sm text-white font-medium">{BRAND.phone}</p>
-                    </div>
-                  </a>
-                  <a
-                    href={`mailto:${BRAND.email}`}
-                    className="flex items-center gap-3 p-3 rounded-xl bg-white/5 border border-white/5 hover:bg-white/10 transition-colors group"
-                  >
-                    <div className="flex items-center justify-center w-10 h-10 rounded-lg bg-brand-gradient text-white shrink-0">
-                      <Mail className="w-4 h-4" />
-                    </div>
-                    <div>
-                      <p className="text-[10px] text-gray-500 uppercase tracking-wider">Email Us</p>
-                      <p className="text-sm text-white font-medium">{BRAND.email}</p>
-                    </div>
-                  </a>
-                </div>
-              </div>
-
-              {/* Floating badges */}
-              <motion.div
-                animate={{ y: [0, -8, 0] }}
-                transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute -top-4 -right-4 px-4 py-2.5 rounded-xl glass border border-white/10"
-              >
-                <p className="text-[10px] text-gray-400">New Placement</p>
-                <p className="text-sm font-bold text-emerald-400">+3 This Week</p>
               </motion.div>
+            </AnimatePresence>
+          </div>
+        </motion.div>
 
-              <motion.div
-                animate={{ y: [0, 8, 0] }}
-                transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
-                className="absolute -bottom-3 -left-3 px-4 py-2.5 rounded-xl glass border border-white/10"
-              >
-                <p className="text-[10px] text-gray-400">Candidate Rating</p>
-                <p className="text-sm font-bold text-cyan-400">⭐ 4.9/5</p>
-              </motion.div>
-            </div>
-          </motion.div>
-        </div>
-      </div>
+        {/* ─── 6. Minimalist 4-Column Live Trust Strip ─── */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.5 }}
+          className="mt-14 pt-8 border-t border-white/10 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-4xl mx-auto"
+        >
+          <div className="text-center">
+            <p className="text-2xl sm:text-3xl font-black text-cyan-400 font-heading">
+              500+
+            </p>
+            <p className="text-[11px] sm:text-xs text-gray-300 font-medium mt-0.5">
+              Placed Candidates
+            </p>
+          </div>
 
-      {/* Section divider wave */}
-      <div className="absolute bottom-0 left-0 right-0">
-        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" className="w-full h-16 sm:h-24">
-          <path
-            d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
-            fill="#F5F7FA"
-          />
-        </svg>
+          <div className="text-center">
+            <p className="text-2xl sm:text-3xl font-black text-cyan-400 font-heading">
+              95%
+            </p>
+            <p className="text-[11px] sm:text-xs text-gray-300 font-medium mt-0.5">
+              Offer Success Rate
+            </p>
+          </div>
+
+          <div className="text-center">
+            <p className="text-2xl sm:text-3xl font-black text-cyan-400 font-heading">
+              200+
+            </p>
+            <p className="text-[11px] sm:text-xs text-gray-300 font-medium mt-0.5">
+              Hiring Partner MNCs
+            </p>
+          </div>
+
+          <div className="text-center">
+            <p className="text-2xl sm:text-3xl font-black text-amber-400 font-heading flex items-center justify-center gap-1">
+              <Star className="w-5 h-5 fill-amber-400" /> 4.9/5
+            </p>
+            <p className="text-[11px] sm:text-xs text-gray-300 font-medium mt-0.5">
+              Verified Student Rating
+            </p>
+          </div>
+        </motion.div>
       </div>
     </section>
   );

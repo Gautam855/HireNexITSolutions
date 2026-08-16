@@ -16,8 +16,11 @@ const certIcons = [
 export function CertificationsSection() {
   const { ref, inView } = useInView({ triggerOnce: true, threshold: 0.2 });
 
+  // Double the items for seamless infinite scroll
+  const doubledCerts = [...CERTIFICATIONS, ...CERTIFICATIONS];
+
   return (
-    <section className="py-14 sm:py-16 bg-white border-y border-gray-200/60" id="certifications">
+    <section className="py-14 sm:py-16 bg-white border-y border-gray-200/60 overflow-hidden" id="certifications">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
           ref={ref}
@@ -26,24 +29,47 @@ export function CertificationsSection() {
           transition={{ duration: 0.6 }}
           className="text-center"
         >
-          <h2 className="font-heading text-xl sm:text-2xl font-semibold text-navy-900 mb-8">
-            Certifications & Memberships
+          <h2 className="font-heading text-xl sm:text-2xl font-semibold text-navy-900 mb-3">
+            Trusted Credentials & Partnerships
           </h2>
-          <div className="flex flex-wrap justify-center gap-4">
-            {CERTIFICATIONS.map((cert, i) => (
-              <motion.div
-                key={cert}
-                initial={{ opacity: 0, scale: 0.9 }}
-                animate={inView ? { opacity: 1, scale: 1 } : {}}
-                transition={{ duration: 0.4, delay: i * 0.08 }}
-                className="inline-flex items-center gap-2.5 px-5 py-3 rounded-xl bg-gray-50 border border-gray-200/60 text-sm font-medium text-navy-900 hover:shadow-md hover:border-blue-700/20 transition-all duration-300"
-              >
-                <span className="text-blue-700">{certIcons[i]}</span>
-                {cert}
-              </motion.div>
-            ))}
-          </div>
+          <p className="text-sm text-gray-500 mb-8 max-w-md mx-auto">
+            Recognized by leading certification bodies and industry organizations.
+          </p>
         </motion.div>
+      </div>
+
+      {/* Row 1 — scrolls right */}
+      <div className="relative mb-3">
+        <div className="absolute left-0 top-0 bottom-0 w-20 bg-gradient-to-r from-white to-transparent z-10 pointer-events-none" />
+        <div className="absolute right-0 top-0 bottom-0 w-20 bg-gradient-to-l from-white to-transparent z-10 pointer-events-none" />
+        <div className="flex animate-marquee" style={{ width: "max-content" }}>
+          {doubledCerts.map((cert, i) => (
+            <div
+              key={`row1-${i}`}
+              className="inline-flex items-center gap-2.5 px-6 py-3.5 mx-2 rounded-xl bg-gray-50 border border-gray-200/60 text-sm font-medium text-navy-900 hover:shadow-md hover:border-blue-700/20 hover:bg-white transition-all duration-300 shrink-0"
+            >
+              <span className="text-blue-700">{certIcons[i % CERTIFICATIONS.length]}</span>
+              {cert}
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Row 2 — scrolls left (reversed) */}
+      <div className="relative">
+        <div className="absolute left-0 top-0 bottom-0 w-20 bg-gradient-to-r from-white to-transparent z-10 pointer-events-none" />
+        <div className="absolute right-0 top-0 bottom-0 w-20 bg-gradient-to-l from-white to-transparent z-10 pointer-events-none" />
+        <div className="flex animate-marquee-reverse" style={{ width: "max-content" }}>
+          {doubledCerts.map((cert, i) => (
+            <div
+              key={`row2-${i}`}
+              className="inline-flex items-center gap-2.5 px-6 py-3.5 mx-2 rounded-xl bg-gray-50 border border-gray-200/60 text-sm font-medium text-navy-900 hover:shadow-md hover:border-blue-700/20 hover:bg-white transition-all duration-300 shrink-0"
+            >
+              <span className="text-cyan-400">{certIcons[i % CERTIFICATIONS.length]}</span>
+              {cert}
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );

@@ -6,7 +6,7 @@ import React from "react";
 
 interface GradientButtonProps extends HTMLMotionProps<"button"> {
   variant?: "filled" | "outline";
-  size?: "default" | "lg" | "sm";
+  size?: "default" | "lg" | "sm" | "md";
   href?: string;
   children: React.ReactNode;
   className?: string;
@@ -22,6 +22,7 @@ export function GradientButton({
 }: GradientButtonProps) {
   const sizeClasses = {
     sm: "px-5 py-2 text-sm",
+    md: "px-7 py-3 text-sm",
     default: "px-7 py-3 text-sm",
     lg: "px-9 py-4 text-base",
   };

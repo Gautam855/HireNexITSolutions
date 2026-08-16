@@ -6,6 +6,7 @@ import { CareerDestinationsSection } from "@/components/sections/portfolio";
 import { StatsSection } from "@/components/sections/stats";
 import { CertificationsSection } from "@/components/sections/tech-stack";
 import { TestimonialsSection } from "@/components/sections/testimonials";
+import { HireNexAdvantageSection } from "@/components/sections/advantage";
 import { TrainingSection } from "@/components/sections/pricing";
 import { BlogPreviewSection } from "@/components/sections/blog-preview";
 import { CTABannerSection } from "@/components/sections/cta-banner";
@@ -21,6 +22,7 @@ export default function Home() {
       <StatsSection />
       <CertificationsSection />
       <TestimonialsSection />
+      <HireNexAdvantageSection />
       <TrainingSection />
       <BlogPreviewSection />
       <CTABannerSection />
