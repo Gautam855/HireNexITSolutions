@@ -119,7 +119,7 @@ export default function ContactPage() {
                 { icon: <Mail className="w-5 h-5" />, label: "Email Us", value: BRAND.email, href: `mailto:${BRAND.email}` },
                 { icon: <Phone className="w-5 h-5" />, label: "Call Us", value: BRAND.phone, href: `tel:${BRAND.phone}` },
                 { icon: <MapPin className="w-5 h-5" />, label: "Visit Us", value: BRAND.address, href: "#" },
-                { icon: <Clock className="w-5 h-5" />, label: "Business Hours", value: "Mon – Fri: 9:00 AM – 7:00 PM IST", href: "#" },
+                { icon: <Clock className="w-5 h-5" />, label: "Business Hours", value: "Mon – Fri: 7:30 PM – 4:30 AM IST", href: "#" },
                 { icon: <MessageCircle className="w-5 h-5" />, label: "WhatsApp", value: "Chat with us instantly", href: `https://wa.me/${BRAND.whatsapp.replace(/[^0-9]/g, "")}` },
               ].map((item) => (
                 <a key={item.label} href={item.href}

@@ -140,7 +140,7 @@ export function Navbar() {
               >
                 <Image
                   src="/new_logo.png"
-                  alt="Hire Nex IT Solutions"
+                  alt="HireNex IT Solutions"
                   width={150}
                   height={100}
                   className="h-9 sm:h-11 w-auto object-contain"
@@ -343,7 +343,7 @@ export function Navbar() {
                                 )}
                               </div>
                               <p className="text-[11px] text-gray-500 line-clamp-1 mt-0.5">
-                                {prog.duration || "8-12 Weeks"} • {prog.category}
+                                {prog.duration || "4 Weeks"} • {prog.category}
                               </p>
                             </div>
                           </Link>
@@ -467,7 +467,7 @@ export function Navbar() {
                   <div className="flex items-center gap-2">
                     <Image
                       src="/new_logo.png"
-                      alt="Hire Nex"
+                      alt="HireNex"
                       width={120}
                       height={80}
                       className="h-8 w-auto object-contain"

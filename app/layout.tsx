@@ -19,11 +19,11 @@ const sora = Sora({
 
 export const metadata: Metadata = {
   title: {
-    default: "IT Staffing Agency & IT Recruitment Solutions — Hire Nex IT Solutions",
-    template: "%s | Hire Nex IT Solutions",
+    default: "IT Staffing Agency & IT Recruitment Solutions — HireNex IT Solutions",
+    template: "%s | HireNex IT Solutions",
   },
   description:
-    "Hire Nex IT Solutions is a leading IT staffing agency connecting verified tech talent with global companies. Training, resume building, interview support, and placement services.",
+    "HireNex IT Solutions is a leading IT staffing agency connecting verified tech talent with global companies. Training, resume building, interview support, and placement services.",
   keywords: [
     "IT staffing",
     "IT recruitment",
@@ -33,19 +33,19 @@ export const metadata: Metadata = {
     "resume building",
     "interview preparation",
     "career counseling",
-    "Hire Nex",
+    "HireNex",
   ],
   openGraph: {
-    title: "IT Staffing Agency — Hire Nex IT Solutions",
+    title: "IT Staffing Agency — HireNex IT Solutions",
     description:
       "Hire Smarter. Get Hired Faster. Connecting verified talent with global companies across IT, Engineering, and Business roles.",
     type: "website",
     locale: "en_IN",
-    siteName: "Hire Nex IT Solutions",
+    siteName: "HireNex IT Solutions",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hire Nex IT Solutions — IT Staffing Agency",
+    title: "HireNex IT Solutions — IT Staffing Agency",
     description: "Hire Smarter. Get Hired Faster.",
   },
   icons: {

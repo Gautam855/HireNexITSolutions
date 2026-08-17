@@ -71,7 +71,7 @@ export default function BlogPage() {
 
           {/* Heading */}
           <h1 className="font-heading text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-[1.15] tracking-tight max-w-4xl mx-auto mb-6">
-            The Hire Nex <span className="text-shimmer">Tech Career Blog</span>
+            The HireNex <span className="text-shimmer">Tech Career Blog</span>
           </h1>
 
           {/* Subtitle */}

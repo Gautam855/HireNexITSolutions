@@ -70,7 +70,7 @@ export const DETAILED_SERVICES: Record<string, ServiceDetail> = {
     heroDescription:
       "Join interactive live classes designed specifically for beginners and career switchers. Learn practical tools, build real software projects with mentor support, and gain the exact skills companies hire for.",
     whyItMatters: {
-      title: "Why Learn With Hire Nex IT Solutions?",
+      title: "Why Learn With HireNex IT Solutions?",
       description:
         "College degrees and self-study videos often focus only on theory without practical application. Our instructors are active IT engineers who guide you through real tools, live coding, and industry standards so you become 100% job-ready.",
       highlights: [
@@ -186,11 +186,11 @@ export const DETAILED_SERVICES: Record<string, ServiceDetail> = {
     ],
     testimonial: {
       quote:
-        "Coming from a non-CS background, I was scared of coding. The instructors at Hire Nex explained everything from scratch with so much patience. Within 4 weeks of completing the training, I got placed at Cognizant!",
-      name: "Rahul Sharma",
+        "Coming from a non-CS background, I was scared of coding. The instructors at HireNex explained everything from scratch with so much patience. Within 4 weeks of completing the training, I got placed at Google!",
+      name: "Vamsi Reddy",
       role: "Junior Data Analyst",
-      company: "Cognizant",
-      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80",
+      company: "Google",
+      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80",
       rating: 5,
       salaryHike: "6.5 LPA Starting Package",
     },
@@ -340,10 +340,10 @@ export const DETAILED_SERVICES: Record<string, ServiceDetail> = {
     ],
     testimonial: {
       quote:
-        "I was applying on LinkedIn for 2 months with zero responses. After Hire Nex rebuilt my resume with the right keywords, I received 4 interview calls in just 10 days! Absolutely worth it.",
-      name: "Pooja Verma",
+        "I was applying on LinkedIn for 2 months with zero responses. After HireNex rebuilt my resume with the right keywords, I received 4 interview calls in just 10 days! Absolutely worth it.",
+      name: "Vineet Kaur",
       role: "Business Analyst",
-      company: "Deloitte",
+      company: "PWC",
       avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&auto=format&fit=crop&q=80",
       rating: 5,
       salaryHike: "8.2 LPA Placement",
@@ -373,7 +373,7 @@ export const DETAILED_SERVICES: Record<string, ServiceDetail> = {
     badge: "Senior Mentor Coaching",
     tagline: "Practice real technical and HR interview rounds with active senior IT professionals.",
     icon: "UserCheck",
-    heroImage: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=1200&auto=format&fit=crop&q=80",
+    heroImage: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=1200&auto=format&fit=crop&q=80",
     secondaryImage: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=1000&auto=format&fit=crop&q=80",
     heroDescription:
       "Overcome interview anxiety with private 1-on-1 video mock sessions. Senior engineers and hiring managers simulate real interview rounds, evaluate your answers, and provide actionable feedback so you speak with total confidence.",
@@ -495,10 +495,10 @@ export const DETAILED_SERVICES: Record<string, ServiceDetail> = {
     testimonial: {
       quote:
         "The mock interview with my mentor changed everything. He pointed out small mistakes in how I explained my SQL and Python projects that were costing me offers. In my next interview with Infosys, I was calm and cleared all 3 rounds easily!",
-      name: "Amit Kulkarni",
+      name: "Nishil Mistry",
       role: "Software Engineer",
-      company: "Infosys",
-      avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&auto=format&fit=crop&q=80",
+      company: "IBM",
+      avatar: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200&auto=format&fit=crop&q=80",
       rating: 5,
       salaryHike: "7.0 LPA Offer",
     },
@@ -648,13 +648,13 @@ export const DETAILED_SERVICES: Record<string, ServiceDetail> = {
     ],
     testimonial: {
       quote:
-        "The pattern-based approach saved me months of aimless practice. Instead of solving hundreds of random problems, I learned the 14 core patterns and cleared the Wipro and TCS coding rounds in the same week!",
-      name: "Vikram Nair",
+        "The pattern-based approach saved me months of aimless practice. Instead of solving hundreds of random problems, I learned the core patterns and cleared the coding rounds easily!",
+      name: "Manan Vakta",
       role: "Java Developer",
-      company: "Wipro",
-      avatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&auto=format&fit=crop&q=80",
+      company: "Microsoft",
+      avatar: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&auto=format&fit=crop&q=80",
       rating: 5,
-      salaryHike: "6.8 LPA Placement",
+      salaryHike: "8.5 LPA Placement",
     },
     faqs: [
       {
@@ -802,10 +802,10 @@ export const DETAILED_SERVICES: Record<string, ServiceDetail> = {
     ],
     testimonial: {
       quote:
-        "Joining Accenture on an unfamiliar Cloud stack made me nervous. My mentor walked me through our project architecture and helped me debug tricky sprint tasks every evening. I cleared my probation with flying colors!",
-      name: "Neha Gupta",
+        "Joining on an unfamiliar Cloud stack made me nervous. My mentor walked me through our project architecture and helped me debug tricky sprint tasks every evening. I cleared my probation with flying colors!",
+      name: "Vaishnavi Reddy",
       role: "Cloud Associate",
-      company: "Accenture",
+      company: "IBM",
       avatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200&auto=format&fit=crop&q=80",
       rating: 5,
       salaryHike: "9.5 LPA Retained",
@@ -956,11 +956,11 @@ export const DETAILED_SERVICES: Record<string, ServiceDetail> = {
     ],
     testimonial: {
       quote:
-        "Within one week of updating my LinkedIn with Hire Nex's copy and custom banner, my profile views jumped by 300%. Two Capgemini recruiters reached out directly, and I landed my current role through an inbound InMail!",
-      name: "Karthik R.",
+        "Within one week of updating my LinkedIn with HireNex's copy and custom banner, my profile views jumped by 300%. Two Amazon recruiters reached out directly, and I landed my current role through an inbound InMail!",
+      name: "Manan Vakta",
       role: "React Developer",
-      company: "Capgemini",
-      avatar: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200&auto=format&fit=crop&q=80",
+      company: "Amazon",
+      avatar: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&auto=format&fit=crop&q=80",
       rating: 5,
       salaryHike: "8.0 LPA Package",
     },
@@ -1110,11 +1110,11 @@ export const DETAILED_SERVICES: Record<string, ServiceDetail> = {
     ],
     testimonial: {
       quote:
-        "I had a 2-year career gap after my B.Com and had no idea how to enter IT. The counseling call gave me a crystal-clear 3-month roadmap for Data Analytics. Today, I'm working as a full-time Analyst at Tech Mahindra!",
-      name: "Sneha Patel",
+        "I had a 2-year career gap after my degree and had no idea how to enter IT. The counseling call gave me a crystal-clear 4-week roadmap. Today, I'm working as a full-time Analyst!",
+      name: "Vineet Kaur",
       role: "Non-IT to Data Analyst",
-      company: "Tech Mahindra",
-      avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&auto=format&fit=crop&q=80",
+      company: "PWC",
+      avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&auto=format&fit=crop&q=80",
       rating: 5,
       salaryHike: "6.2 LPA Career Switch",
     },
@@ -1264,11 +1264,11 @@ export const DETAILED_SERVICES: Record<string, ServiceDetail> = {
     ],
     testimonial: {
       quote:
-        "After finishing my Full Stack training, Hire Nex shared my profile directly with three of their partner companies. Within 3 weeks, I completed my interview rounds and joined HCL Tech as a Full Stack Developer. The service was 100% free!",
-      name: "Deepak Soni",
-      role: "Full Stack Developer",
-      company: "HCL Tech",
-      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80",
+        "After finishing my Full Stack training, HireNex shared my profile directly with three of their partner companies. Within 3 weeks, I completed my interview rounds and joined Tesla. The service was 100% free!",
+      name: "Prathana Ramesh",
+      role: "Cloud Specialist",
+      company: "Tesla",
+      avatar: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=200&auto=format&fit=crop&q=80",
       rating: 5,
       salaryHike: "7.8 LPA Offer Letter",
     },
@@ -1279,7 +1279,7 @@ export const DETAILED_SERVICES: Record<string, ServiceDetail> = {
           "No, never! Our placement assistance is 100% free for candidates. Our corporate hiring partners sponsor our platform when they hire talented candidates.",
       },
       {
-        question: "Which companies recruit through Hire Nex IT Solutions?",
+        question: "Which companies recruit through HireNex IT Solutions?",
         answer:
           "We partner with 200+ companies including prominent IT service MNCs, consulting firms, financial tech institutions, and fast-growing product startups across India.",
       },

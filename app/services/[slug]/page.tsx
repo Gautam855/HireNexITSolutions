@@ -82,7 +82,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   return {
-    title: `${service.title} | Hire Nex IT Solutions`,
+    title: `${service.title} | HireNex IT Solutions`,
     description: service.heroDescription,
   };
 }
@@ -214,7 +214,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                       </div>
                       <div>
                         <p className="text-xs font-bold text-navy-900 leading-tight">
-                          Hire Nex IT Verified Service
+                          HireNex IT Verified Service
                         </p>
                         <p className="text-[11px] text-gray-500 font-medium">
                           Guided by active IT professionals
@@ -316,7 +316,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
         </div>
       </section>
 
-      {/* ─── 3. Visual Before vs With Hire Nex Comparison ─── */}
+      {/* ─── 3. Visual Before vs With HireNex Comparison ─── */}
       <section className="py-20 bg-gray-50 border-b border-gray-200">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-12 items-center">
@@ -324,7 +324,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
             <div className="lg:col-span-5 space-y-6">
               <div>
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold uppercase tracking-wider">
-                  <Zap className="w-3.5 h-3.5" /> The Hire Nex Difference
+                  <Zap className="w-3.5 h-3.5" /> The HireNex Difference
                 </span>
                 <h2 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-bold text-navy-900 mt-3 leading-tight">
                   {service.whyItMatters.title}
@@ -358,11 +358,11 @@ export default async function ServiceDetailPage({ params }: PageProps) {
             {/* Right Column: Side-by-Side Comparison Box */}
             <div className="lg:col-span-7">
               <div className="grid sm:grid-cols-2 gap-4 bg-white p-6 sm:p-8 rounded-3xl border border-gray-200 shadow-md">
-                {/* Without Hire Nex */}
+                {/* Without HireNex */}
                 <div className="p-5 rounded-2xl bg-rose-50/50 border border-rose-100 flex flex-col justify-between">
                   <div>
                     <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-rose-100 text-rose-800 text-xs font-bold mb-4">
-                      <X className="w-3.5 h-3.5" /> Without Hire Nex
+                      <X className="w-3.5 h-3.5" /> Without HireNex
                     </div>
                     <p className="text-xs text-rose-900 font-semibold mb-3">
                       The traditional frustrating process:
@@ -378,11 +378,11 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                   </div>
                 </div>
 
-                {/* With Hire Nex */}
+                {/* With HireNex */}
                 <div className="p-5 rounded-2xl bg-blue-50/50 border border-blue-200/80 flex flex-col justify-between shadow-sm">
                   <div>
                     <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-600 text-white text-xs font-bold mb-4 shadow-sm">
-                      <Check className="w-3.5 h-3.5" /> With Hire Nex IT
+                      <Check className="w-3.5 h-3.5" /> With HireNex IT
                     </div>
                     <p className="text-xs text-blue-900 font-semibold mb-3">
                       Our streamlined guaranteed path:
@@ -614,7 +614,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
               <div className="p-6 sm:p-8 rounded-3xl bg-white border-2 border-blue-200/80 shadow-lg text-center">
                 <div className="relative w-16 h-16 rounded-full overflow-hidden mx-auto mb-4 border-2 border-blue-600 shadow-md">
                   <Image
-                    src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&auto=format&fit=crop&q=80"
+                    src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=200&auto=format&fit=crop&q=80"
                     alt="Senior Career Advisor"
                     fill
                     className="object-cover"

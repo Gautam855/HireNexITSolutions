@@ -46,7 +46,7 @@ const CULTURE_GALLERY = [
   {
     title: "Corporate Placement Drives",
     desc: "Direct interview scheduling with HR managers across 200+ partner companies, bypassing crowded job portals.",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&auto=format&fit=crop&q=80",
+    image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=800&auto=format&fit=crop&q=80",
     badge: "Direct Hiring",
   },
   {
@@ -68,23 +68,23 @@ const MENTORS = [
     name: "Vikram Malhotra",
     role: "Head of Technical Training",
     experience: "12+ Years in Full Stack & Cloud",
-    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop&q=80",
+    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&auto=format&fit=crop&q=80",
     specialty: "Java, Microservices, React & AWS",
-    exCompany: "Ex-Tech Mahindra Lead",
+    exCompany: "Ex-Microsoft Lead",
   },
   {
     name: "Ananya Deshmukh",
     role: "Lead Data Science Mentor",
     experience: "9+ Years in Big Data & ML",
-    image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&auto=format&fit=crop&q=80",
+    image: "https://images.unsplash.com/photo-1551836248-4822eb99767c?w=400&auto=format&fit=crop&q=80",
     specialty: "Python, SQL, Power BI & Scikit-Learn",
-    exCompany: "Ex-Deloitte Senior Analyst",
+    exCompany: "Ex-IBM Senior Analyst",
   },
   {
     name: "Rajesh Kumar",
     role: "Placement & HR Operations Lead",
     experience: "11+ Years Corporate Hiring",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&q=80",
+    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&auto=format&fit=crop&q=80",
     specialty: "Talent Acquisition & Enterprise Hiring",
     exCompany: "Corporate HR Specialist",
   },
@@ -94,7 +94,7 @@ const MENTORS = [
     experience: "8+ Years in Product Management",
     image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&auto=format&fit=crop&q=80",
     specialty: "Agile, Scrum, JIRA & BRD Writing",
-    exCompany: "Ex-Cognizant BA Lead",
+    exCompany: "Ex-Google BA Lead",
   },
 ];
 
@@ -134,7 +134,7 @@ export default function AboutPage() {
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass border border-white/10 text-xs font-semibold text-cyan-300 mb-6 shadow-md">
             <Sparkles className="w-3.5 h-3.5 text-cyan-400 animate-pulse" />
-            About Hire Nex IT Solutions
+            About HireNex IT Solutions
           </div>
 
           {/* Heading */}
@@ -179,7 +179,7 @@ export default function AboutPage() {
               <div className="relative h-80 sm:h-[480px] w-full rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-gray-100 group">
                 <Image
                   src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1000&auto=format&fit=crop&q=80"
-                  alt="Hire Nex IT Team Collaborating"
+                  alt="HireNex IT Team Collaborating"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
                   sizes="(max-width: 768px) 100vw, 50vw"
@@ -194,7 +194,7 @@ export default function AboutPage() {
                       <Building2 className="w-5 h-5" />
                     </div>
                     <div>
-                      <p className="text-xs font-bold text-navy-900">Hire Nex IT Headquarters</p>
+                      <p className="text-xs font-bold text-navy-900">HireNex IT Headquarters</p>
                       <p className="text-[10px] text-gray-500">Trusted by IT aspirants nationwide</p>
                     </div>
                   </div>
@@ -217,7 +217,7 @@ export default function AboutPage() {
               </div>
 
               <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
-                Hire Nex IT Solutions was established with a singular conviction: <span className="font-semibold text-navy-900">academic credentials shouldn&apos;t limit career potential.</span> Too many talented graduates and career switchers struggle not because they lack intellect, but because traditional education fails to teach current industry tools and interview tactics.
+                HireNex IT Solutions was established with a singular conviction: <span className="font-semibold text-navy-900">academic credentials shouldn&apos;t limit career potential.</span> Too many talented graduates and career switchers struggle not because they lack intellect, but because traditional education fails to teach current industry tools and interview tactics.
               </p>
 
               <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
@@ -265,7 +265,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold uppercase tracking-wider">
-              <Users className="w-3.5 h-3.5" /> Life at Hire Nex
+              <Users className="w-3.5 h-3.5" /> Life at HireNex
             </span>
             <h2 className="font-heading text-2xl sm:text-4xl font-bold text-navy-900 mt-2.5">
               How We Help You Succeed Every Step of the Way
@@ -428,16 +428,24 @@ export default function AboutPage() {
           {/* Hiring Partner Badges */}
           <div className="flex flex-wrap items-center justify-center gap-3 max-w-4xl mx-auto">
             {[
-              "Cognizant",
-              "Deloitte",
+              "Advent Health",
+              "CVS Health",
+              "Optimus",
+              "Tesla",
+              "Amazon",
+              "Google",
+              "Microsoft",
+              "Meta",
+              "Bank Of America",
+              "GPC",
               "Infosys",
-              "Tata Consultancy Services",
-              "HCL Technologies",
-              "Tech Mahindra",
-              "Capgemini",
-              "Wipro",
-              "LTIMindtree",
-              "Accenture",
+              "Vertex One",
+              "Geico",
+              "IBM",
+              "Intel",
+              "Samsung",
+              "PWC",
+              "All Fortune 500 Companies",
             ].map((company, i) => (
               <div
                 key={i}

@@ -39,10 +39,10 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
     badge: "No Coding Experience Needed",
     tagline: "Learn how to plan software projects and talk with clients.",
     icon: "BarChart3",
-    heroImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1000&auto=format&fit=crop&q=80",
+    heroImage: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1000&auto=format&fit=crop&q=80",
     heroDescription:
       "A Business Analyst understands what a client wants and explains it simply to the software development team. This role requires zero coding and is one of the easiest ways for non-IT and freshers to get into top IT companies.",
-    duration: "8 Weeks",
+    duration: "4 Weeks",
     format: "Live Online Classes + Real Projects",
     level: "Beginner Friendly (Zero Coding)",
     averageSalary: "₹6.5 - ₹14 LPA / $80k - $110k",
@@ -53,7 +53,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "01",
         title: "Basics of Software Projects & BA Role",
-        duration: "Week 1 - 2",
+        duration: "Week 1",
         topics: [
           "What does a Business Analyst do every day in an IT company?",
           "How software projects are built: Agile vs Scrum vs Waterfall",
@@ -63,7 +63,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "02",
         title: "Writing Project Documents & Flowcharts",
-        duration: "Week 3 - 4",
+        duration: "Week 2",
         topics: [
           "How to write clear Business Requirement Documents (BRD)",
           "Writing simple User Stories that developers can understand",
@@ -73,7 +73,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "03",
         title: "Using JIRA & Simple SQL Data Queries",
-        duration: "Week 5 - 6",
+        duration: "Week 3",
         topics: [
           "How to use JIRA tool to assign tasks and track sprint progress",
           "Running daily standup meetings and backlog planning",
@@ -83,7 +83,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "04",
         title: "User Testing & Real Project Practice",
-        duration: "Week 7 - 8",
+        duration: "Week 4",
         topics: [
           "User Acceptance Testing (UAT) to check if software works properly",
           "Complete real-world mobile app project from scratch",
@@ -127,7 +127,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
     heroImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&auto=format&fit=crop&q=80",
     heroDescription:
       "Every company has lots of sales and user data. A Data Analyst uses Excel, SQL, and Power BI to build colorful dashboards that help business managers make smart decisions.",
-    duration: "10 Weeks",
+    duration: "4 Weeks",
     format: "Live Online Classes + Projects",
     level: "Beginner to Advanced",
     averageSalary: "₹6 - ₹14 LPA / $75k - $110k",
@@ -138,7 +138,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "01",
         title: "Excel for Business & Basic Statistics",
-        duration: "Week 1 - 2",
+        duration: "Week 1",
         topics: [
           "Essential Excel formulas: VLOOKUP, XLOOKUP, INDEX/MATCH",
           "Pivot tables, slicers, and summary reports",
@@ -148,7 +148,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "02",
         title: "SQL Queries & Database Management",
-        duration: "Week 3 - 4",
+        duration: "Week 2",
         topics: [
           "Writing SQL queries to extract data from tables (SELECT, WHERE, JOIN)",
           "Grouping numbers, counting, and filtering records easily",
@@ -158,7 +158,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "03",
         title: "Python for Data Cleaning",
-        duration: "Week 5 - 7",
+        duration: "Week 3",
         topics: [
           "Python basics for data (Pandas and NumPy libraries)",
           "Fixing missing values and cleaning messy datasets",
@@ -168,7 +168,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "04",
         title: "Power BI & Tableau Dashboard Creation",
-        duration: "Week 8 - 10",
+        duration: "Week 4",
         topics: [
           "Connecting Excel and SQL data directly into Power BI",
           "Building interactive visual charts and KPI scorecards",
@@ -209,10 +209,10 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
     badge: "High Salary Growth",
     tagline: "Learn to build smart computer models that predict future trends.",
     icon: "Microscope",
-    heroImage: "https://images.unsplash.com/photo-1507668077129-56e32842fceb?w=1000&auto=format&fit=crop&q=80",
+    heroImage: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=1000&auto=format&fit=crop&q=80",
     heroDescription:
       "Learn Python, data analysis, and predictive machine learning models. Discover how Netflix recommends movies and how banks predict loan defaults using data science.",
-    duration: "12 Weeks",
+    duration: "4 Weeks",
     format: "Live Online + Hands-On Coding",
     level: "Beginner to Intermediate",
     averageSalary: "₹9 - ₹22 LPA / $100k - $150k",
@@ -223,7 +223,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "01",
         title: "Python for Data Science",
-        duration: "Week 1 - 3",
+        duration: "Week 1",
         topics: [
           "Python basics, data structures, and loops",
           "Working with data tables using Pandas and NumPy",
@@ -233,7 +233,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "02",
         title: "Machine Learning Algorithms Made Simple",
-        duration: "Week 4 - 7",
+        duration: "Week 2",
         topics: [
           "Predicting prices with Regression models",
           "Classifying data with Decision Trees and Random Forests",
@@ -243,7 +243,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "03",
         title: "Natural Language & Text Processing",
-        duration: "Week 8 - 10",
+        duration: "Week 3",
         topics: [
           "Analyzing customer review sentiment (Positive vs Negative)",
           "Building simple movie and product recommendation systems",
@@ -252,7 +252,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "04",
         title: "Deploying Models & Portfolio Building",
-        duration: "Week 11 - 12",
+        duration: "Week 4",
         topics: [
           "Turning your Python model into a clickable web app with Streamlit",
           "Publishing your code on GitHub to show to employers",
@@ -288,10 +288,10 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
     badge: "Trending Tech in 2026",
     tagline: "Learn how to build smart AI tools and ChatGPT-like apps.",
     icon: "Bot",
-    heroImage: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1000&auto=format&fit=crop&q=80",
+    heroImage: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1000&auto=format&fit=crop&q=80",
     heroDescription:
       "Learn modern AI, Deep Learning, and Generative AI from the ground up. Build your own AI chatbots, image recognition models, and smart tools using Python and PyTorch.",
-    duration: "14 Weeks",
+    duration: "4 Weeks",
     format: "Live Online Classes + Projects",
     level: "Intermediate",
     averageSalary: "₹10 - ₹25 LPA / $115k - $165k",
@@ -302,7 +302,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "01",
         title: "Deep Learning & Neural Networks",
-        duration: "Week 1 - 4",
+        duration: "Week 1",
         topics: [
           "How artificial neural networks work in simple terms",
           "Building image recognition models with PyTorch",
@@ -311,7 +311,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "02",
         title: "Generative AI & AI Chatbots",
-        duration: "Week 5 - 8",
+        duration: "Week 2",
         topics: [
           "How Large Language Models (LLMs) like ChatGPT work",
           "Building custom AI chatbots that can read your PDFs and answer questions",
@@ -320,7 +320,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "03",
         title: "Making AI Apps Ready for Users",
-        duration: "Week 9 - 11",
+        duration: "Week 3",
         topics: [
           "Connecting AI models to web apps using FastAPI",
           "Testing and improving model response quality",
@@ -329,7 +329,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "04",
         title: "Cloud Deployment & Interview Prep",
-        duration: "Week 12 - 14",
+        duration: "Week 4",
         topics: [
           "Deploying your AI web app on cloud servers",
           "Portfolio review, resume tailoring, and mock interviews",
@@ -367,7 +367,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
     heroImage: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1000&auto=format&fit=crop&q=80",
     heroDescription:
       "Java is used by almost every big bank and IT multinational company. Learn Core Java, Spring Boot, databases, and REST APIs to get hired as a Java Developer.",
-    duration: "10 Weeks",
+    duration: "4 Weeks",
     format: "Live Coding Cohort + Daily Labs",
     level: "Beginner to Intermediate",
     averageSalary: "₹6.5 - ₹16 LPA / $85k - $125k",
@@ -378,7 +378,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "01",
         title: "Core Java & Object-Oriented Programming",
-        duration: "Week 1 - 3",
+        duration: "Week 1",
         topics: [
           "Java basics, variables, loops, methods, and arrays",
           "Classes, Objects, Inheritance, and Polymorphism explained simply",
@@ -388,7 +388,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "02",
         title: "Spring Boot & Building Web APIs",
-        duration: "Week 4 - 6",
+        duration: "Week 2",
         topics: [
           "What is Spring Boot and how to create web backend projects",
           "Creating REST APIs that send and receive data",
@@ -398,7 +398,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "03",
         title: "Security & Database Connections",
-        duration: "Week 7 - 9",
+        duration: "Week 3",
         topics: [
           "User login and authentication with Spring Security & JWT",
           "Writing clean database queries and error handling",
@@ -407,7 +407,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "04",
         title: "Real Project & Interview Prep",
-        duration: "Week 10",
+        duration: "Week 4",
         topics: [
           "Building a complete online store backend with Java",
           "Top Java interview questions and coding practice rounds",
@@ -445,7 +445,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
     heroImage: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1000&auto=format&fit=crop&q=80",
     heroDescription:
       "Python is easy to read, write, and understand. Learn Python fundamentals, Django, FastAPI, and database connectivity to build fast web backends and start your IT career.",
-    duration: "10 Weeks",
+    duration: "4 Weeks",
     format: "Live Online + Practice Projects",
     level: "Beginner Friendly",
     averageSalary: "₹6 - ₹15 LPA / $80k - $120k",
@@ -456,7 +456,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "01",
         title: "Python Fundamentals & Logic Building",
-        duration: "Week 1 - 3",
+        duration: "Week 1",
         topics: [
           "Python syntax, variables, lists, dictionaries, and functions",
           "Object-Oriented Programming (OOP) in simple terms",
@@ -466,7 +466,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "02",
         title: "Building Fast APIs with FastAPI",
-        duration: "Week 4 - 6",
+        duration: "Week 2",
         topics: [
           "Creating lightning-fast web backend APIs with FastAPI",
           "Connecting Python to PostgreSQL databases",
@@ -476,7 +476,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "03",
         title: "Django Web Framework",
-        duration: "Week 7 - 8",
+        duration: "Week 3",
         topics: [
           "Building complete web applications with Django",
           "Creating admin panels, forms, and database models",
@@ -485,7 +485,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "04",
         title: "Capstone Project & Interview Readiness",
-        duration: "Week 9 - 10",
+        duration: "Week 4",
         topics: [
           "Deploying your Python web app online for free",
           "Common Python interview questions, coding tests, and resume tips",
@@ -523,7 +523,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
     heroImage: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000&auto=format&fit=crop&q=80",
     heroDescription:
       "Learn to build full websites from scratch — from what users see on their screens (HTML, CSS, React) to the database and server behind it (Node.js, Express, SQL).",
-    duration: "12 Weeks",
+    duration: "4 Weeks",
     format: "Live Interactive Bootcamp + Labs",
     level: "Beginner to Intermediate",
     averageSalary: "₹7 - ₹18 LPA / $90k - $135k",
@@ -534,7 +534,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "01",
         title: "Frontend Web Design (HTML, CSS, JavaScript)",
-        duration: "Week 1 - 4",
+        duration: "Week 1",
         topics: [
           "Building modern responsive web pages with HTML5 and Tailwind CSS",
           "JavaScript programming basics: Variables, Functions, Events, and DOM",
@@ -544,7 +544,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "02",
         title: "Backend Servers (Node.js, Express, SQL)",
-        duration: "Week 5 - 8",
+        duration: "Week 2",
         topics: [
           "Creating web servers and REST APIs with Node.js and Express",
           "Storing user data in PostgreSQL and MongoDB databases",
@@ -554,7 +554,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "03",
         title: "Connecting Frontend with Backend",
-        duration: "Week 9 - 10",
+        duration: "Week 3",
         topics: [
           "Fetching data from APIs and displaying it dynamically in React",
           "Building payment buttons, user dashboards, and search filters",
@@ -563,7 +563,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "04",
         title: "Live Project & Career Launch",
-        duration: "Week 11 - 12",
+        duration: "Week 4",
         topics: [
           "Deploying your full website online on Vercel / Netlify",
           "Technical coding test practice, portfolio review, and mock interviews",
@@ -601,7 +601,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
     heroImage: "https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=1000&auto=format&fit=crop&q=80",
     heroDescription:
       "A Project Manager organizes work, helps developers remove blockers, and keeps the client updated. This leadership role is ideal for experienced professionals or non-tech graduates wanting to lead teams.",
-    duration: "8 Weeks",
+    duration: "4 Weeks",
     format: "Live Interactive Masterclasses",
     level: "All Experience Levels",
     averageSalary: "₹9 - ₹20 LPA / $90k - $140k",
@@ -612,7 +612,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "01",
         title: "Basics of IT Project Management",
-        duration: "Week 1 - 2",
+        duration: "Week 1",
         topics: [
           "Role of a Project Manager and Scrum Master in tech companies",
           "Planning project goals, timelines, and team responsibilities",
@@ -621,7 +621,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "02",
         title: "Agile & Scrum Execution in Practice",
-        duration: "Week 3 - 4",
+        duration: "Week 2",
         topics: [
           "Running daily standups, sprint planning, and review meetings",
           "Using JIRA tool to assign tasks and track team velocity",
@@ -630,7 +630,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "03",
         title: "Risk Management & Client Communication",
-        duration: "Week 5 - 6",
+        duration: "Week 3",
         topics: [
           "Handling project delays and resolving team blockers",
           "Clear status reporting to senior leadership and clients",
@@ -639,7 +639,7 @@ export const DETAILED_TRAINING_PROGRAMS: Record<string, TrainingDetail> = {
       {
         number: "04",
         title: "Certification Prep & Interview Coaching",
-        duration: "Week 7 - 8",
+        duration: "Week 4",
         topics: [
           "Practice drills for Scrum Master (CSM) and PMP certification questions",
           "1-on-1 mock interviews and resume polish for management roles",

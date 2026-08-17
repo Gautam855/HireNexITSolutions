@@ -62,7 +62,7 @@ export function CTABannerSection() {
             <div className="lg:col-span-4 hidden lg:flex justify-center">
               <div className="relative w-64 h-64 rounded-3xl overflow-hidden border-4 border-white/30 shadow-2xl">
                 <Image
-                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&auto=format&fit=crop&q=80"
+                  src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&auto=format&fit=crop&q=80"
                   alt="Friendly mentor"
                   fill
                   className="object-cover"

@@ -77,7 +77,7 @@ export function HireNexAdvantageSection() {
     <section className="py-20 sm:py-28 bg-white" id="advantage">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          label="The Hire Nex Advantage"
+          label="The HireNex Advantage"
           title="Why Students Love Learning With Us"
           subtitle="Compare how we make your job search faster and easier than doing it alone."
         />
@@ -96,13 +96,13 @@ export function HireNexAdvantageSection() {
                   <Sparkles className="w-3 h-3" /> Quick Comparison
                 </span>
                 <h3 className="font-heading text-lg sm:text-xl font-bold text-navy-900 mt-2">
-                  Applying Alone vs With Hire Nex
+                  Applying Alone vs With HireNex
                 </h3>
               </div>
               <div className="hidden sm:flex items-center gap-2 text-xs font-semibold">
                 <span className="text-red-500">Applying Alone</span>
                 <span>/</span>
-                <span className="text-blue-700 font-bold">With Hire Nex</span>
+                <span className="text-blue-700 font-bold">With HireNex</span>
               </div>
             </div>
 

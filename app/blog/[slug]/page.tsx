@@ -40,12 +40,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   if (!post) {
     return {
-      title: "Article Not Found | Hire Nex IT Solutions",
+      title: "Article Not Found | HireNex IT Solutions",
     };
   }
 
   return {
-    title: `${post.title} | Hire Nex IT Solutions`,
+    title: `${post.title} | HireNex IT Solutions`,
     description: post.excerpt,
     openGraph: {
       title: post.title,
@@ -298,7 +298,7 @@ export default async function SingleBlogPage({ params }: PageProps) {
               <div className="p-6 rounded-3xl bg-gray-50 border-2 border-blue-200 shadow-lg text-center">
                 <div className="relative w-14 h-14 rounded-full overflow-hidden mx-auto mb-3 border-2 border-blue-600">
                   <Image
-                    src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&auto=format&fit=crop&q=80"
+                    src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=200&auto=format&fit=crop&q=80"
                     alt="Senior Tech Counselor"
                     fill
                     className="object-cover"
@@ -337,9 +337,9 @@ export default async function SingleBlogPage({ params }: PageProps) {
 
                 <div className="space-y-3">
                   {[
-                    { title: "Data Analyst Track", slug: "data-analyst", duration: "8 Weeks" },
-                    { title: "Business Analyst Track", slug: "business-analyst", duration: "10 Weeks" },
-                    { title: "Software Developer Track", slug: "software-developer", duration: "12 Weeks" },
+                    { title: "Data Analyst Track", slug: "data-analyst", duration: "4 Weeks" },
+                    { title: "Business Analyst Track", slug: "business-analyst", duration: "4 Weeks" },
+                    { title: "Software Developer Track", slug: "software-developer", duration: "4 Weeks" },
                   ].map((track) => (
                     <Link
                       key={track.slug}

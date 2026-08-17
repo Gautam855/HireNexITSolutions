@@ -97,29 +97,29 @@ const SERVICE_HIGHLIGHTS = [
 
 const SUCCESS_STORIES = [
   {
-    name: "Rahul Sharma",
+    name: "Vamsi Reddy",
     role: "Junior Data Analyst",
-    company: "Cognizant",
+    company: "Google",
     salary: "6.5 LPA",
-    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80",
-    quote: "Hire Nex gave me the confidence and practical skills to switch from mechanical to IT. Placed within 4 weeks!",
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80",
+    quote: "HireNex gave me the confidence and practical skills to switch from mechanical to IT. Placed within 4 weeks!",
     service: "Online IT Training",
   },
   {
-    name: "Pooja Verma",
+    name: "Vineet Kaur",
     role: "Business Analyst",
-    company: "Deloitte",
+    company: "PWC",
     salary: "8.2 LPA",
     image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&auto=format&fit=crop&q=80",
     quote: "The ATS resume makeover immediately generated 4 interview calls in just 10 days after 2 months of silence.",
     service: "Resume Making",
   },
   {
-    name: "Amit Kulkarni",
+    name: "Nishil Mistry",
     role: "Software Engineer",
     company: "Infosys",
     salary: "7.0 LPA",
-    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&auto=format&fit=crop&q=80",
+    image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200&auto=format&fit=crop&q=80",
     quote: "The mock interview practice with senior engineers helped me answer tricky technical and HR rounds smoothly.",
     service: "Interview Practice",
   },
@@ -522,7 +522,7 @@ export default function ServicesPage() {
               <div className="p-6 sm:p-8 rounded-3xl bg-gray-50 border-2 border-blue-200/90 shadow-xl text-center">
                 <div className="relative w-16 h-16 rounded-full overflow-hidden mx-auto mb-4 border-2 border-blue-600 shadow-md">
                   <Image
-                    src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&auto=format&fit=crop&q=80"
+                    src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=200&auto=format&fit=crop&q=80"
                     alt="Senior Career Counselor"
                     fill
                     className="object-cover"
@@ -571,7 +571,7 @@ export default function ServicesPage() {
             Ready to Land Your Dream IT Job?
           </h2>
           <p className="text-sm sm:text-base text-blue-100 max-w-xl mx-auto leading-relaxed">
-            Join hundreds of candidates who accelerated their placement timeline with Hire Nex IT Solutions. Talk to an advisor today for free.
+            Join hundreds of candidates who accelerated their placement timeline with HireNex IT Solutions. Talk to an advisor today for free.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-3">
             <GradientButton

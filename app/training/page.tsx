@@ -84,19 +84,19 @@ const TRAINING_GUARANTEES = [
 
 const SUCCESS_STORIES = [
   {
-    name: "Rahul Sharma",
+    name: "Vamsi Reddy",
     role: "Junior Data Analyst",
-    company: "Cognizant",
+    company: "Google",
     salary: "6.5 LPA",
-    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80",
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80",
     quote:
-      "Coming from a mechanical background, I had zero coding knowledge. The mentors taught Python & SQL step-by-step. Placed at Cognizant in 4 weeks!",
+      "Coming from a mechanical background, I had zero coding knowledge. The mentors taught Python & SQL step-by-step. Placed at Google in 4 weeks!",
     course: "Data Analyst Track",
   },
   {
-    name: "Pooja Verma",
+    name: "Vineet Kaur",
     role: "Business Analyst",
-    company: "Deloitte",
+    company: "PWC",
     salary: "8.2 LPA",
     image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&auto=format&fit=crop&q=80",
     quote:
@@ -104,11 +104,11 @@ const SUCCESS_STORIES = [
     course: "Business Analyst Track",
   },
   {
-    name: "Deepak Soni",
+    name: "Nishil Mistry",
     role: "Full Stack Developer",
-    company: "HCL Tech",
+    company: "Amazon",
     salary: "7.8 LPA",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80",
+    image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200&auto=format&fit=crop&q=80",
     quote:
       "React and Node JS training was 100% hands-on. Building real full-stack web applications made passing technical rounds easy.",
     course: "Software Developer Track",
@@ -173,7 +173,7 @@ export default function TrainingPage() {
           {/* Quick Training Highlights Ribbon */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-4xl mx-auto">
             <div className="glass rounded-2xl p-4 border border-white/10 text-center">
-              <p className="text-2xl font-black text-cyan-400 font-heading">8-12 Weeks</p>
+              <p className="text-2xl font-black text-cyan-400 font-heading">4 Weeks</p>
               <p className="text-xs text-gray-300 font-medium mt-0.5">Course Duration</p>
             </div>
             <div className="glass rounded-2xl p-4 border border-white/10 text-center">
@@ -308,7 +308,7 @@ export default function TrainingPage() {
                     <div className="p-5">
                       <div className="flex items-center gap-2 text-xs text-gray-500 mb-3">
                         <Clock className="w-3.5 h-3.5 text-cyan-600" />
-                        <span className="font-medium">{program.duration || "8-12 Weeks"} • Live Online</span>
+                        <span className="font-medium">{program.duration || "4 Weeks"} • Live Online</span>
                       </div>
 
                       <p className="text-xs text-gray-600 line-clamp-2 leading-relaxed mb-4">
@@ -353,7 +353,7 @@ export default function TrainingPage() {
         </div>
       </section>
 
-      {/* ─── 4. Why Train with Hire Nex IT Solutions ─── */}
+      {/* ─── 4. Why Train with HireNex IT Solutions ─── */}
       <section className="py-20 bg-white border-b border-gray-200">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-12 items-center">
@@ -459,7 +459,7 @@ export default function TrainingPage() {
               From Zero Coding to High-Paying Tech Jobs
             </h2>
             <p className="text-gray-600 mt-1.5 text-xs sm:text-sm">
-              Read how students and career switchers launched their software careers with Hire Nex.
+              Read how students and career switchers launched their software careers with HireNex.
             </p>
           </div>
 

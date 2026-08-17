@@ -65,7 +65,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   return {
-    title: `${program.title} | Hire Nex IT Solutions`,
+    title: `${program.title} | HireNex IT Solutions`,
     description: program.heroDescription,
   };
 }

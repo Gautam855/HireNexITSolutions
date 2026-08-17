@@ -152,7 +152,7 @@ export function TrainingSection() {
 
                     <div className="absolute bottom-3 left-3 flex items-center gap-1.5 text-xs text-white font-medium drop-shadow-sm">
                       <Clock className="w-3.5 h-3.5 text-cyan-300" />
-                      <span>{program.duration || "8-12 Weeks"} Live</span>
+                      <span>{program.duration || "4 Weeks"} Live</span>
                     </div>
                   </div>
 

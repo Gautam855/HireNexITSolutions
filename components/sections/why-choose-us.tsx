@@ -32,7 +32,7 @@ export function WhyChooseUsSection() {
               <div className="relative h-[440px] sm:h-[480px] w-full">
                 <Image
                   src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=900&auto=format&fit=crop&q=80"
-                  alt="Hire Nex friendly career mentors"
+                  alt="HireNex friendly career mentors"
                   fill
                   className="object-cover"
                 />
