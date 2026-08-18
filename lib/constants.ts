@@ -5,11 +5,11 @@ export const BRAND = {
   description:
     "HireNex IT Solutions helps students, freshers, and professionals learn in-demand tech skills, prepare for interviews, and get hired by great companies.",
   email: "info@hirenex.com",
-  phone: "+91 98XXX XXXXX",
+  phone: "+91 8982234590",
   whatsapp: "+918982234590",
   address: "971 US Highway 202N, Ste R, Branchburg, New Jersey 08876",
   socials: {
-    linkedin: "https://linkedin.com/company/hirenex",
+    linkedin: "https://www.linkedin.com/company/hirenex-it-solutions-llc/",
     twitter: "https://twitter.com/hirenex",
     instagram: "https://instagram.com/hirenex",
   },

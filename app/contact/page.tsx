@@ -86,7 +86,7 @@ export default function ContactPage() {
                   <div className="grid sm:grid-cols-2 gap-5">
                     <div>
                       <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-1.5">Phone Number</label>
-                      <input id="phone" type="tel" placeholder="+91 98XXX XXXXX" {...register("phone")}
+                      <input id="phone" type="tel" placeholder="+91 8982234590" {...register("phone")}
                         className="w-full px-4 py-3 text-sm rounded-xl border border-gray-200 bg-gray-50 text-navy-900 placeholder:text-gray-400 focus:outline-none focus:border-blue-700/50 focus:ring-2 focus:ring-blue-700/10 transition-colors" />
                     </div>
                     <div>
