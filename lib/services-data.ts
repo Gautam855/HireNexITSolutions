@@ -83,7 +83,7 @@ export const DETAILED_SERVICES: Record<string, ServiceDetail> = {
     metrics: [
       { label: "Course Completion Rate", value: "96%" },
       { label: "Real Projects Built", value: "4+ per course" },
-      { label: "Average Placement Time", value: "4 Weeks" },
+      { label: "Average Placement Time", value: "2-3 Months" },
       { label: "Student Satisfaction", value: "4.9 / 5" },
     ],
     featureShowcases: [

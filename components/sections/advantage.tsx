@@ -129,7 +129,7 @@ export function HireNexAdvantageSection() {
             {/* Simple metrics */}
             <div className="mt-6 pt-5 border-t border-gray-200 grid grid-cols-3 gap-2 text-center">
               <div className="p-3 rounded-xl bg-white border border-gray-200">
-                <p className="text-lg font-bold text-blue-700 font-heading">4 Weeks</p>
+                <p className="text-lg font-bold text-blue-700 font-heading">2-3 Months</p>
                 <p className="text-[11px] text-gray-500">Avg. Placement</p>
               </div>
               <div className="p-3 rounded-xl bg-white border border-gray-200">

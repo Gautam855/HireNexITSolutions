@@ -72,8 +72,8 @@ const SERVICE_HIGHLIGHTS = [
   {
     icon: <Zap className="w-6 h-6 text-blue-700" />,
     title: "Fast-Track Placement",
-    desc: "Average 4 weeks from initial profile optimization to corporate interview calls.",
-    metric: "4 Weeks",
+    desc: "Average 2-3 months from initial profile optimization to corporate interview calls.",
+    metric: "2-3 Months",
   },
   {
     icon: <Users className="w-6 h-6 text-blue-700" />,
