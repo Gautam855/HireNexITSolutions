@@ -187,7 +187,7 @@ export const DETAILED_SERVICES: Record<string, ServiceDetail> = {
     testimonial: {
       quote:
         "Coming from a non-CS background, I was scared of coding. The instructors at HireNex explained everything from scratch with so much patience. Within 4 weeks of completing the training, I got placed at Google!",
-      name: "Vamsi Reddy",
+      name: "Vamsi Krishna Reddy",
       role: "Junior Data Analyst",
       company: "Google",
       avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80",
@@ -494,13 +494,13 @@ export const DETAILED_SERVICES: Record<string, ServiceDetail> = {
     ],
     testimonial: {
       quote:
-        "The mock interview with my mentor changed everything. He pointed out small mistakes in how I explained my SQL and Python projects that were costing me offers. In my next interview with Infosys, I was calm and cleared all 3 rounds easily!",
-      name: "Nishil Mistry",
-      role: "Software Engineer",
-      company: "IBM",
-      avatar: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200&auto=format&fit=crop&q=80",
+        "The mock interview with my mentor changed everything. He pointed out small mistakes in how I explained my SQL and Python projects that were costing me offers. In my next interview with Google, I was calm and cleared all rounds easily!",
+      name: "Vamsi Krishna Reddy",
+      role: "Junior Data Analyst",
+      company: "Google",
+      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80",
       rating: 5,
-      salaryHike: "7.0 LPA Offer",
+      salaryHike: "6.5 LPA Starting Package",
     },
     faqs: [
       {
@@ -1264,13 +1264,13 @@ export const DETAILED_SERVICES: Record<string, ServiceDetail> = {
     ],
     testimonial: {
       quote:
-        "After finishing my Full Stack training, HireNex shared my profile directly with three of their partner companies. Within 3 weeks, I completed my interview rounds and joined Tesla. The service was 100% free!",
-      name: "Prathana Ramesh",
-      role: "Cloud Specialist",
-      company: "Tesla",
-      avatar: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=200&auto=format&fit=crop&q=80",
+        "Coming from a non-IT background, HireNex shared my profile directly with their partner companies. Within 3 weeks, I completed my interview rounds and received my IBM offer letter!",
+      name: "Vaishnavi Reddy",
+      role: "Python Developer",
+      company: "IBM",
+      avatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200&auto=format&fit=crop&q=80",
       rating: 5,
-      salaryHike: "7.8 LPA Offer Letter",
+      salaryHike: "9.5 LPA Offer",
     },
     faqs: [
       {

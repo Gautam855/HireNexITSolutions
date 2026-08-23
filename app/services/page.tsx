@@ -97,7 +97,7 @@ const SERVICE_HIGHLIGHTS = [
 
 const SUCCESS_STORIES = [
   {
-    name: "Vamsi Reddy",
+    name: "Vamsi Krishna Reddy",
     role: "Junior Data Analyst",
     company: "Google",
     salary: "6.5 LPA",
@@ -113,15 +113,6 @@ const SUCCESS_STORIES = [
     image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&auto=format&fit=crop&q=80",
     quote: "The ATS resume makeover immediately generated 4 interview calls in just 10 days after 2 months of silence.",
     service: "Resume Making",
-  },
-  {
-    name: "Nishil Mistry",
-    role: "Software Engineer",
-    company: "Infosys",
-    salary: "7.0 LPA",
-    image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200&auto=format&fit=crop&q=80",
-    quote: "The mock interview practice with senior engineers helped me answer tricky technical and HR rounds smoothly.",
-    service: "Interview Practice",
   },
 ];
 
@@ -436,7 +427,7 @@ export default function ServicesPage() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid sm:grid-cols-2 max-w-4xl mx-auto gap-6">
             {SUCCESS_STORIES.map((story, i) => (
               <div
                 key={i}

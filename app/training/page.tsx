@@ -84,7 +84,7 @@ const TRAINING_GUARANTEES = [
 
 const SUCCESS_STORIES = [
   {
-    name: "Vamsi Reddy",
+    name: "Vamsi Krishna Reddy",
     role: "Junior Data Analyst",
     company: "Google",
     salary: "6.5 LPA",
@@ -102,16 +102,6 @@ const SUCCESS_STORIES = [
     quote:
       "The practical Agile and JIRA case studies gave me real confidence. Interviewers were impressed with my portfolio projects.",
     course: "Business Analyst Track",
-  },
-  {
-    name: "Nishil Mistry",
-    role: "Full Stack Developer",
-    company: "Amazon",
-    salary: "7.8 LPA",
-    image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200&auto=format&fit=crop&q=80",
-    quote:
-      "React and Node JS training was 100% hands-on. Building real full-stack web applications made passing technical rounds easy.",
-    course: "Software Developer Track",
   },
 ];
 
@@ -463,7 +453,7 @@ export default function TrainingPage() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid sm:grid-cols-2 max-w-4xl mx-auto gap-6">
             {SUCCESS_STORIES.map((story, i) => (
               <div
                 key={i}

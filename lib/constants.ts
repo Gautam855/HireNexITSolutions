@@ -366,13 +366,13 @@ export interface Testimonial {
 export const TESTIMONIALS: Testimonial[] = [
   {
     id: 1,
-    name: "Vamsi Reddy",
+    name: "Vamsi Krishna Reddy",
     role: "Data Analyst",
     company: "Placed at Fortune 500",
     quote:
       "I was completely new to data tools. The teachers taught everything in simple language with practical examples. Within 4 weeks of completing my training, I got my job offer letter!",
     rating: 5,
-    avatar: "VR",
+    avatar: "VKR",
     photo: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&auto=format&fit=crop&q=80",
   },
   {
@@ -407,28 +407,6 @@ export const TESTIMONIALS: Testimonial[] = [
     rating: 5,
     avatar: "VR",
     photo: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&auto=format&fit=crop&q=80",
-  },
-  {
-    id: 5,
-    name: "Nishil Mistry",
-    role: "Machine Learning Engineer",
-    company: "Placed at Amazon",
-    quote:
-      "The real hands-on projects we built in class made my resume stand out. When the interviewer asked me technical questions, I answered easily because we had already practiced them.",
-    rating: 5,
-    avatar: "NM",
-    photo: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=300&auto=format&fit=crop&q=80",
-  },
-  {
-    id: 6,
-    name: "Prathana Ramesh",
-    role: "Cloud Specialist",
-    company: "Placed at Tesla",
-    quote:
-      "Even after I joined my new job, their on-the-job support helped me understand my office work easily during my initial weeks. Truly the best support team!",
-    rating: 5,
-    avatar: "PR",
-    photo: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=300&auto=format&fit=crop&q=80",
   },
 ];
 
