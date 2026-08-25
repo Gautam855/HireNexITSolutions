@@ -6,7 +6,7 @@ import { SectionHeading } from "@/components/section-heading";
 import { GradientButton } from "@/components/gradient-button";
 import { BRAND, SERVICES } from "@/lib/constants";
 import {
-  Mail, Phone, MapPin, Clock, Send, CheckCircle, MessageCircle,
+  Mail, Phone, MapPin, Clock, Send, CheckCircle, AlertCircle, Loader2, MessageCircle,
 } from "lucide-react";
 import { motion } from "framer-motion";
 import { PixelParticles } from "@/components/pixel-particles";
@@ -21,13 +21,35 @@ interface ContactFormData {
 
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
+  const [loading, setLoading] = useState(false);
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
+
   const { register, handleSubmit, formState: { errors }, reset } = useForm<ContactFormData>();
 
-  const onSubmit = (data: ContactFormData) => {
-    console.log("Form submitted:", data);
-    setSubmitted(true);
-    reset();
-    setTimeout(() => setSubmitted(false), 5000);
+  const onSubmit = async (data: ContactFormData) => {
+    setLoading(true);
+    setErrorMessage(null);
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+
+      const result = await res.json();
+
+      if (!res.ok || !result.success) {
+        throw new Error(result.message || "Failed to send message. Please try again.");
+      }
+
+      setSubmitted(true);
+      reset();
+      setTimeout(() => setSubmitted(false), 8000);
+    } catch (err: any) {
+      setErrorMessage(err.message || "Something went wrong. Please try again or reach out on WhatsApp.");
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -62,7 +84,15 @@ export default function ContactPage() {
                   <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }}
                     className="mb-6 flex items-center gap-3 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-700">
                     <CheckCircle className="w-5 h-5 shrink-0" />
-                    <p className="text-sm font-medium">Thank you! We&apos;ll get back to you within 24 hours.</p>
+                    <p className="text-sm font-medium">Thank you! Your message has been sent to info@hirenexitsolutions.com. We&apos;ll get back to you within 24 hours.</p>
+                  </motion.div>
+                )}
+
+                {errorMessage && (
+                  <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }}
+                    className="mb-6 flex items-center gap-3 p-4 rounded-xl bg-red-50 border border-red-200 text-red-700">
+                    <AlertCircle className="w-5 h-5 shrink-0" />
+                    <p className="text-sm font-medium">{errorMessage}</p>
                   </motion.div>
                 )}
 
@@ -71,6 +101,7 @@ export default function ContactPage() {
                     <div>
                       <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-1.5">Full Name *</label>
                       <input id="name" type="text" placeholder="John Doe"
+                        disabled={loading}
                         {...register("name", { required: "Name is required" })}
                         className={`w-full px-4 py-3 text-sm rounded-xl border bg-gray-50 text-navy-900 placeholder:text-gray-400 focus:outline-none focus:border-blue-700/50 focus:ring-2 focus:ring-blue-700/10 transition-colors ${errors.name ? "border-red-400" : "border-gray-200"}`} />
                       {errors.name && <p className="mt-1 text-xs text-red-500">{errors.name.message}</p>}
@@ -78,6 +109,7 @@ export default function ContactPage() {
                     <div>
                       <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-1.5">Email Address *</label>
                       <input id="email" type="email" placeholder="john@example.com"
+                        disabled={loading}
                         {...register("email", { required: "Email is required", pattern: { value: /^[^\s@]+@[^\s@]+\.[^\s@]+$/, message: "Invalid email" } })}
                         className={`w-full px-4 py-3 text-sm rounded-xl border bg-gray-50 text-navy-900 placeholder:text-gray-400 focus:outline-none focus:border-blue-700/50 focus:ring-2 focus:ring-blue-700/10 transition-colors ${errors.email ? "border-red-400" : "border-gray-200"}`} />
                       {errors.email && <p className="mt-1 text-xs text-red-500">{errors.email.message}</p>}
@@ -87,14 +119,16 @@ export default function ContactPage() {
                     <div>
                       <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-1.5">Phone Number</label>
                       <input id="phone" type="tel" placeholder="+91 8982234590" {...register("phone")}
+                        disabled={loading}
                         className="w-full px-4 py-3 text-sm rounded-xl border border-gray-200 bg-gray-50 text-navy-900 placeholder:text-gray-400 focus:outline-none focus:border-blue-700/50 focus:ring-2 focus:ring-blue-700/10 transition-colors" />
                     </div>
                     <div>
                       <label htmlFor="service" className="block text-sm font-medium text-gray-700 mb-1.5">Service Needed *</label>
                       <select id="service" {...register("service", { required: "Please select a service" })}
+                        disabled={loading}
                         className={`w-full px-4 py-3 text-sm rounded-xl border bg-gray-50 text-navy-900 focus:outline-none focus:border-blue-700/50 focus:ring-2 focus:ring-blue-700/10 transition-colors ${errors.service ? "border-red-400" : "border-gray-200"}`}>
                         <option value="">Select a service</option>
-                        {SERVICES.map((s) => <option key={s.slug} value={s.slug}>{s.title}</option>)}
+                        {SERVICES.map((s) => <option key={s.slug} value={s.title}>{s.title}</option>)}
                       </select>
                       {errors.service && <p className="mt-1 text-xs text-red-500">{errors.service.message}</p>}
                     </div>
@@ -102,12 +136,21 @@ export default function ContactPage() {
                   <div>
                     <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-1.5">Your Message *</label>
                     <textarea id="message" rows={5} placeholder="Tell us about your goals..."
+                      disabled={loading}
                       {...register("message", { required: "Message is required", minLength: { value: 10, message: "At least 10 characters" } })}
                       className={`w-full px-4 py-3 text-sm rounded-xl border bg-gray-50 text-navy-900 placeholder:text-gray-400 focus:outline-none focus:border-blue-700/50 focus:ring-2 focus:ring-blue-700/10 transition-colors resize-none ${errors.message ? "border-red-400" : "border-gray-200"}`} />
                     {errors.message && <p className="mt-1 text-xs text-red-500">{errors.message.message}</p>}
                   </div>
-                  <GradientButton type="submit" size="lg" className="w-full sm:w-auto">
-                    <Send className="w-4 h-4" /> Send Message
+                  <GradientButton type="submit" size="lg" className="w-full sm:w-auto" disabled={loading}>
+                    {loading ? (
+                      <>
+                        <Loader2 className="w-4 h-4 animate-spin" /> Sending...
+                      </>
+                    ) : (
+                      <>
+                        <Send className="w-4 h-4" /> Send Message
+                      </>
+                    )}
                   </GradientButton>
                 </form>
               </div>

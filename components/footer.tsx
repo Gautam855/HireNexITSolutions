@@ -1,9 +1,10 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { BRAND, NAV_LINKS, SERVICES } from "@/lib/constants";
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Mail, Phone, MapPin, Loader2, CheckCircle2, AlertCircle } from "lucide-react";
 
 const socialIcons: Record<string, React.ReactNode> = {
   linkedin: (
@@ -19,6 +20,43 @@ const socialIcons: Record<string, React.ReactNode> = {
 
 export function Footer() {
   const serviceLinks = SERVICES.slice(0, 7);
+  const [newsletterEmail, setNewsletterEmail] = useState("");
+  const [newsletterLoading, setNewsletterLoading] = useState(false);
+  const [newsletterStatus, setNewsletterStatus] = useState<"idle" | "success" | "error">("idle");
+  const [newsletterMsg, setNewsletterMsg] = useState("");
+
+  const handleNewsletterSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!newsletterEmail || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(newsletterEmail)) {
+      setNewsletterStatus("error");
+      setNewsletterMsg("Please enter a valid email.");
+      return;
+    }
+
+    setNewsletterLoading(true);
+    setNewsletterStatus("idle");
+    try {
+      const res = await fetch("/api/newsletter", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email: newsletterEmail }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.success) {
+        throw new Error(data.message || "Failed to subscribe");
+      }
+      setNewsletterStatus("success");
+      setNewsletterMsg("Subscribed successfully!");
+      setNewsletterEmail("");
+      setTimeout(() => setNewsletterStatus("idle"), 5000);
+    } catch (err: any) {
+      setNewsletterStatus("error");
+      setNewsletterMsg(err.message || "Subscription failed.");
+      setTimeout(() => setNewsletterStatus("idle"), 5000);
+    } finally {
+      setNewsletterLoading(false);
+    }
+  };
 
   return (
     <footer className="bg-navy-950 text-white">
@@ -104,13 +142,33 @@ export function Footer() {
             {/* Newsletter */}
             <div className="mt-6">
               <h4 className="text-xs font-semibold uppercase tracking-wider text-gray-300 mb-2.5">Newsletter</h4>
-              <form className="flex gap-2" onSubmit={(e) => e.preventDefault()}>
-                <input type="email" placeholder="Your email"
-                  className="flex-1 min-w-0 px-3 py-2 text-sm bg-white/5 border border-white/10 rounded-lg text-white placeholder:text-gray-500 focus:outline-none focus:border-cyan-400/50 focus:ring-1 focus:ring-cyan-400/20 transition-colors" />
-                <button type="submit" className="px-3 py-2 text-sm font-medium bg-brand-gradient text-white rounded-lg hover:opacity-90 transition-opacity shrink-0">
-                  Join
+              <form className="flex gap-2" onSubmit={handleNewsletterSubmit}>
+                <input
+                  type="email"
+                  placeholder="Your email"
+                  value={newsletterEmail}
+                  onChange={(e) => setNewsletterEmail(e.target.value)}
+                  disabled={newsletterLoading}
+                  className="flex-1 min-w-0 px-3 py-2 text-sm bg-white/5 border border-white/10 rounded-lg text-white placeholder:text-gray-500 focus:outline-none focus:border-cyan-400/50 focus:ring-1 focus:ring-cyan-400/20 transition-colors disabled:opacity-50"
+                />
+                <button
+                  type="submit"
+                  disabled={newsletterLoading}
+                  className="px-3 py-2 text-sm font-medium bg-brand-gradient text-white rounded-lg hover:opacity-90 transition-opacity shrink-0 flex items-center gap-1.5 disabled:opacity-50"
+                >
+                  {newsletterLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : "Join"}
                 </button>
               </form>
+              {newsletterStatus === "success" && (
+                <p className="mt-2 text-xs text-emerald-400 flex items-center gap-1.5">
+                  <CheckCircle2 className="w-3.5 h-3.5" /> {newsletterMsg}
+                </p>
+              )}
+              {newsletterStatus === "error" && (
+                <p className="mt-2 text-xs text-rose-400 flex items-center gap-1.5">
+                  <AlertCircle className="w-3.5 h-3.5" /> {newsletterMsg}
+                </p>
+              )}
             </div>
           </div>
         </div>
