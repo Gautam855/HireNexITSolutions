@@ -84,6 +84,31 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title: `${service.title} | HireNex IT Solutions`,
     description: service.heroDescription,
+    openGraph: {
+      title: service.title,
+      description: service.heroDescription,
+      url: `/services/${slug}`,
+      images: [
+        {
+          url: service.heroImage,
+          width: 1200,
+          height: 630,
+          alt: service.title,
+        },
+      ],
+      type: "article",
+      siteName: "HireNex IT Solutions",
+    },
+    twitter: {
+      card: "summary_large_image",
+      site: "@hirenex",
+      title: service.title,
+      description: service.heroDescription,
+      images: [service.heroImage],
+    },
+    alternates: {
+      canonical: `/services/${slug}`,
+    },
   };
 }
 

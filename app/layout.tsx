@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Sora } from "next/font/google";
+import { GoogleAnalytics, GoogleTagManager } from "@next/third-parties/google";
 import "./globals.css";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
@@ -18,6 +19,7 @@ const sora = Sora({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://hirenexitsolutions.com"),
   title: {
     default: "IT Staffing Agency & IT Recruitment Solutions — HireNex IT Solutions",
     template: "%s | HireNex IT Solutions",
@@ -42,11 +44,21 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     siteName: "HireNex IT Solutions",
+    images: [
+      {
+        url: "/icon.png",
+        width: 512,
+        height: 512,
+        alt: "HireNex IT Solutions",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
+    site: "@hirenex",
     title: "HireNex IT Solutions — IT Staffing Agency",
     description: "Hire Smarter. Get Hired Faster.",
+    images: ["/icon.png"],
   },
   icons: {
     icon: [
@@ -58,6 +70,12 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
+  },
+  verification: {
+    google: "WIzhDdiMXCh5wcqS2_e8-sfwUHkA_KOcMtsyK-2lT6Q",
+  },
+  alternates: {
+    canonical: "/",
   },
 };
 
@@ -72,12 +90,14 @@ export default function RootLayout({
       className={`${inter.variable} ${sora.variable} h-full antialiased`}
       suppressHydrationWarning
     >
+      <GoogleTagManager gtmId="GTM-KWB9X8XF" />
       <body className="min-h-full flex flex-col bg-gray-50" suppressHydrationWarning>
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
         <FloatingButtons />
       </body>
+      <GoogleAnalytics gaId="G-QZ55RYZ7QJ" />
     </html>
   );
 }

@@ -50,7 +50,28 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     openGraph: {
       title: post.title,
       description: post.excerpt,
-      images: [{ url: post.coverImage }],
+      url: `/blog/${slug}`,
+      images: [
+        {
+          url: post.coverImage,
+          width: 1200,
+          height: 630,
+          alt: post.title,
+        },
+      ],
+      type: "article",
+      siteName: "HireNex IT Solutions",
+      authors: [post.author.name],
+    },
+    twitter: {
+      card: "summary_large_image",
+      site: "@hirenex",
+      title: post.title,
+      description: post.excerpt,
+      images: [post.coverImage],
+    },
+    alternates: {
+      canonical: `/blog/${slug}`,
     },
   };
 }
