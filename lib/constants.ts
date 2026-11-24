@@ -11,7 +11,7 @@ export const BRAND = {
   socials: {
     linkedin: "https://www.linkedin.com/company/hirenex-it-solutions-llc/",
     twitter: "https://twitter.com/hirenex",
-    instagram: "https://instagram.com/hirenex",
+    instagram: "https://www.instagram.com/hirenexitsolutionsllc",
   },
 } as const;
 
